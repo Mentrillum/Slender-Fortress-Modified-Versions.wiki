@@ -1,18 +1,18 @@
 Welcome to the Slender Fortress Modified wiki! Regarding setting up the plugin, getting the basic idea of creating bosses, some content for your SF2 Modified servers, questions regarding this, and much more will be provided.
 
 # **Tutorials:**
-Setting up a SF2 Modified server
+[Setting up a SF2 Modified server](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Setting-up-a-SF2-Modified-server)
 
-Creating SF2 bosses
+[Creating SF2 bosses](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Creating-SF2-bosses)
 
-Setting up basic SF2 maps
+Setting up basic SF2 maps (Will come soon)
 
 # **Information about the plugin:**
-Console commands and variables
+[Console commands and variables](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Console-commands-and-variables)
 
-List of map entities
+[List of map entities](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/List-of-map-entities)
 
-Frequently asked questions
+[Frequently asked questions](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Frequently-asked-questions)
 
 # **Download links:**
 [Plugin files](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/releases)
