@@ -29,6 +29,10 @@ The files for SF2 Modified can be found [here](https://www.dropbox.com/s/cg1qyyv
 
 Once you learn how to do this, you basically don't even have to come back here to learn how to install new content in the future. Again, a download of all of SF2 Modified files can be [here](https://www.dropbox.com/s/cg1qyyvs4z3oxct/SF2%20Modified%20Content.zip?dl=0). On the screenshot you should take the highlighted items and drag and drop them to the server files, which can look similar to the second screenshot (Just make sure not to drag and drop each file into the highlighted items).
 
+![Screenshot (190)](https://user-images.githubusercontent.com/42941613/84802332-4df40300-afb5-11ea-928d-773d24621186.png)
+
+![Screenshot (189)](https://user-images.githubusercontent.com/42941613/84802393-67954a80-afb5-11ea-8609-cfacc4d90768.png)
+
 **Maps**
 
 The same process can be applied to maps, but each bsp and nav file must be moved into the maps folder, all maps must require a nav file otherwise no bosses nor proxies can spawn
