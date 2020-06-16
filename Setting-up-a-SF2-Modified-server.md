@@ -18,8 +18,8 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [Collision Hooks (Maintained gamedata)](https://www.dropbox.com/s/60t4rqsd5893qwh/Collisionhooks.zip?dl=0)
 * [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [Send Proxy Manager (First pick up the INC file, then pick up the releases)](https://github.com/akowald/sendproxy)
-* [More Colors] (https://forums.alliedmods.net/showthread.php?t=185016)
-* [Native Votes] (https://github.com/powerlord/sourcemod-nativevotes)
+* [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
+* [Native Votes](https://github.com/powerlord/sourcemod-nativevotes)
 
 **Plugin files**
 
