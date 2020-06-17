@@ -167,6 +167,7 @@ And the official servers of SF2 Modified for keeping the gamemode alive
 * **Demon Hamster's SF2 Server**
 * **Munt's Korean SF2 Server**
 * **Russian Slender Fortress**
+* **Freaks n' Slender**
 * **Disc-FF**
 * **Exultia Community**
 * **[NxN]Nameless' Korean SF2 Server**
