@@ -53,6 +53,14 @@ If all goes well, you should be done with the map cycle, just be sure to open th
 
 As stated before, make sure each map has a designated .nav file, which Sourcepawn Navmesh can read off of, allowing bosses to move, proxies to spawn, and do other commands using the NAV file. Both the BSP and NAV files must all be found inside of tf2/tf/maps.
 
+One last thing you can do is go into the server.cfg and punch in 2 commands.
+```
+tv_enable 1
+tv_name "SlenderTV" //Name this whatever you want
+```
+
+This will allow the boss name to show in the kill feed, its optional, but just about every SF2 Modified server uses this function, so consider giving it a shot.
+
 # **Conclusion**
 
 If all goes well and bosses do not crash your server when they first spawn, you're basically done with setting up SF2 Modified. Now if you want to, you can add more plugins to your server, one plugin you for sure cannot have is RTD if the bat spell roll is enabled, if it is and players use it on the boss, the server will instantly crash. Also, the Stamm Health Regeneration plugin extension is never required for proxies and Boxing maps, as its simply too overpowered. Anti-Fall damage should not be used as not only can you hear ghosts take fall damage, but bosses with a fall damage type won't kill you.
