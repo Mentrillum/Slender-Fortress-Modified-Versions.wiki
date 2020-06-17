@@ -46,8 +46,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Doom's Hellknight (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Hellknight.rar)
 
-[Doom's Guardian (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Guardian.rar)
-
 [Containment Breach Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Containment_Breach.rar)
 
 [Survival Map Pack](https://www.dropbox.com/s/9std54tkvp55gsg/survival_maps.7z)
@@ -102,6 +100,26 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Insanity (From Outside In 2)](https://www.dropbox.com/s/w7uo8z77l6gu0wf/Insanity.zip?dl=0)
 
 [Snatcher (From A Hat in Time)](https://www.dropbox.com/s/k7hv2s6p8gpz14r/Snatcher.zip?dl=0)
+
+[Corrupted Woody and Corrupted Jessie](https://www.dropbox.com/s/fx8amte7ws7dv49/Corrupted%20Woody%20and%20Corrupted%20Jessie.zip?dl=0)
+
+[Doom's Guardian (Reworked)](https://www.dropbox.com/s/lraoji8okejwc5e/Doom%20Guardian.zip?dl=0)
+
+[New Chris Walker](https://www.dropbox.com/s/d4zput29te5nktd/Chris%20Walker.zip?dl=0)
+
+[Big Smoke (PainKiller's and Mentrillum's version)](https://www.dropbox.com/s/afjlej3hdhz834r/Big%20Smoke.zip?dl=0)
+
+[New Death Claw](https://www.dropbox.com/s/mgr33arjnhsq6dh/Death%20Claw.zip?dl=0)
+
+[New Rake](https://www.dropbox.com/s/y425o92a82achin/Rake.zip?dl=0)
+
+[Charlie Metson Jr.](https://www.dropbox.com/s/rdlqmj2mzo8tij9/Charlie%20Metson%20Jr.zip?dl=0)
+
+[Flesh Clown (Created by The Gaben, updated by PainKiller)](https://www.dropbox.com/s/876nbi0m403qqwv/Flesh%20Clown.zip?dl=0)
+
+[Marcus (Created by The Gaben, updated by PainKiller)](https://www.dropbox.com/s/0u293ra468oilr2/Marcus.zip?dl=0)
+
+[Chaos Insurgency Soldiers](https://www.dropbox.com/s/k4x7qeaw5hwi3ys/Chaos%20Insurgency%20Soldiers.zip?dl=0)
 
 More should come soon...
 
