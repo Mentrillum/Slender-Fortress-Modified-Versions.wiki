@@ -5,7 +5,7 @@ Welcome to the Slender Fortress Modified wiki! Regarding setting up the plugin, 
 
 [Creating SF2 bosses](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Creating-SF2-bosses)
 
-Setting up basic SF2 maps (Will come soon)
+[Setting up basic SF2 maps](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Setting-up-basic-SF2-maps)
 
 # **Information about the plugin:**
 [Console commands and variables](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Console-commands-and-variables)
