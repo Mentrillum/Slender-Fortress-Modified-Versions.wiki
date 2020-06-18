@@ -61,6 +61,13 @@ tv_name "SlenderTV" //Name this whatever you want
 
 This will allow the boss name to show in the kill feed, its optional, but just about every SF2 Modified server uses this function, so consider giving it a shot.
 
+# **Hyper Snatcher**
+In the download, you might notice a config file named hypersnatcherboss.cfg, well thats because in the recent build, its not added to the main profiles list. To add him on the core pack since Hyper Snatcher is required for one of the special rounds, open the config file, copy everything inside of it, once copied, locate the profiles.cfg located in tf2/tf/addons/sourcemod/configs/sf2/, open the profiles.cfg file and paste the config just above Slenderman but below the first curly bracket. You don't need to put it above Slenderman, but these screenshots show you how its done.
+
+![shot1](https://user-images.githubusercontent.com/42941613/85055579-9dbc0100-b152-11ea-8f60-b622b9fd25c2.jpg)
+
+![shot2](https://user-images.githubusercontent.com/42941613/85055649-b9270c00-b152-11ea-8998-121fb7b69f32.jpg)
+
 # **Conclusion**
 
 If all goes well and bosses do not crash your server when they first spawn, you're basically done with setting up SF2 Modified. Now if you want to, you can add more plugins to your server, one plugin you for sure cannot have is RTD if the bat spell roll is enabled, if it is and players use it on the boss, the server will instantly crash. Also, the Stamm Health Regeneration plugin extension is never required for proxies and Boxing maps, as its simply too overpowered. Anti-Fall damage should not be used as not only can you hear ghosts take fall damage, but bosses with a fall damage type won't kill you.
