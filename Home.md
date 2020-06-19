@@ -87,7 +87,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Broken v2 (Created by RedFox, updated by Mentrillum)](https://www.dropbox.com/s/gifj4ko3grku27z/Broken%20V2.zip?dl=0)
 
-[Boxing Ring v2a (Created by Demon Hamster Eating my Wafflez, Mentrillum, and The Gaben)](https://www.dropbox.com/s/2i2c58be1t0tot4/Boxing%20Ring%20v2A.zip?dl=0)
+[Boxing Ring v3 (Created by Demon Hamster Eating my Wafflez, Mentrillum, and The Gaben)](https://www.dropbox.com/s/jwrluwzlhwm9fcf/Boxing%20Ring%20v3.zip?dl=0)
 
 [Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper and Jaraxxus downloads for them, KF2 Patriarch (Yes my own port), Hans Volter, and Spaghetti Shrek + Spaghetti Drek)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
 
