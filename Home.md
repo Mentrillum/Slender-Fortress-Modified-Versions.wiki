@@ -40,8 +40,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Amnesia Brute & The Manor (courtesy of Glubbable & Burnout6010)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Brute.rar)
 
-[Cry of Fear's Sawrunner (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Sawrunner.rar)
-
 [Cry of Fear's Simon (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Simon.rar)
 
 [Doom's Hellknight (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Hellknight.rar)
@@ -73,8 +71,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Tyrpo (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Tyrpo.rar)
 
 [Villar (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Villar.rar)
-
-[BEN Drowned (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/BEN.rar)
 
 [Easter Bunny (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bunny.rar)
 
@@ -120,6 +116,22 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Marcus (Created by The Gaben, updated by PainKiller)](https://www.dropbox.com/s/0u293ra468oilr2/Marcus.zip?dl=0)
 
 [Chaos Insurgency Soldiers](https://www.dropbox.com/s/k4x7qeaw5hwi3ys/Chaos%20Insurgency%20Soldiers.zip?dl=0)
+
+[Slenderman and Kate](https://www.dropbox.com/s/rttfe9uyu270mit/Slenderman%20and%20Kate.zip?dl=0)
+
+[Cry of Fear's Sawrunner (Remade by Painkiller)](https://www.dropbox.com/s/xs5usjsx4rw2qyk/New%20Sawrunner.zip?dl=0)
+
+[Ethre (Created by Alphonse and Painkiller)](https://www.dropbox.com/s/5h6t7dacv47gq85/Ethre.zip?dl=0)
+
+[Hans Volter (Created by The Gaben and Painkiller, different from the Boxing variant)](https://www.dropbox.com/s/rdrlnyvoufvrcv9/Hans%20Volter.zip?dl=0)
+
+[New Quadralex](https://www.dropbox.com/s/sivz7gnm1njvey0/Quadralex.zip?dl=0)
+
+[BEN Drowned (Remade by Painkiller)](https://www.dropbox.com/s/gm4ed7kfnegjziq/BEN%20Drowned.zip?dl=0)
+
+[Bad Batter (Created by Alphonse and Painkiller)](https://www.dropbox.com/s/2jjpunmlncl2hr0/Bad%20Batter.zip?dl=0)
+
+[Guilt (Created by The Gaben, updated by Painkiller)](https://www.dropbox.com/s/hfb93cgesf0rncy/Guilt.zip?dl=0)
 
 More should come soon...
 
