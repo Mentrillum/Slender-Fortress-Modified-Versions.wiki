@@ -133,6 +133,14 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Guilt (Created by The Gaben, updated by Painkiller)](https://www.dropbox.com/s/hfb93cgesf0rncy/Guilt.zip?dl=0)
 
+[New Patriarch and Fleshpound](https://www.dropbox.com/s/f35o8ohcy16647y/Patriarch%20and%20Fleshpound.zip?dl=0)
+
+[New Frank Manera (Remade by Painkiller)](https://www.dropbox.com/s/vrihgs1ppdjnlhj/Frank%20Manera.zip?dl=0)
+
+[Squidward Suicide (Remade by Painkiller, originally from LRG)](https://www.dropbox.com/s/ih8ddh4iy2dxyzk/Squidward%20Suicide.zip?dl=0)
+
+[Craig (Created by Painkiller)](https://www.dropbox.com/s/siz0xesf80g3nng/Craig.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
