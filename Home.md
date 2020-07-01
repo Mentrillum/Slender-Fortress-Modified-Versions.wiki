@@ -141,6 +141,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Craig (Created by Painkiller)](https://www.dropbox.com/s/siz0xesf80g3nng/Craig.zip?dl=0)
 
+[KF2 Patriarch + King Fleshpound](https://www.dropbox.com/s/gvk86mojviphcgs/KF2%20Patriarch%20and%20King%20Fleshpound.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
