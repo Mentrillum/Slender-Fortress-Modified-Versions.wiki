@@ -35,10 +35,10 @@ All decimal values means they are float values, any whole numbers are considered
 | "enable_random_selection"  | 1 | Determines if the boss can be randomly selected  | Set this to 0 if any companions must spawn, or if its for a specific map. You can use enable_random_selection_boxing for boxing maps but make sure enable_random_selection is set to 0  | No  | 
 | "copy"  | 0  | Determines if the boss can make copies of itself | N/A  | No  |
 | "copy_max" | 10 (Don't ask why) | Determines how many copies a boss can have | Never go above 10, period. | Yes "copy" |
-| "teleport_time_min" | 325.0 | How long a boss can teleport near a player minimum | N/A | No |
-| "teleport_time_max" | 1024.0 | How long a boss can teleport near a player maximum | N/A | No |
-| "teleport_range_min" | 5.0 | How far a boss can teleport near a player minimum | N/A | No |
-| "teleport_range_max" | 9.0 | How far a boss can teleport near a player maximum | N/A | No |
+| "teleport_time_min" | 5.0 | How long a boss can teleport near a player minimum | N/A | No |
+| "teleport_time_max" | 9.0 | How long a boss can teleport near a player maximum | N/A | No |
+| "teleport_range_min" | 325.0 | How far a boss can teleport near a player minimum | N/A | No |
+| "teleport_range_max" | 1024.0 | How far a boss can teleport near a player maximum | N/A | No |
 | "teleport_target_rest_period" | 15.0 | How long a boss can not teleport near a new player once it stopped chasing someone | N/A | No |
 | "teleport_target_persistency_period"| 13.0 | How long a boss can teleport near its previous player consistently | N/A | No |
 | "teleport_target_stress_min" | 0.2 | Determines the minimum stress level of current teleportation target required before boss forcibly backs off and puts him in a rest period | N/A | No |
