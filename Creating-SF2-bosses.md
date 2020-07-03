@@ -388,8 +388,8 @@ Using all of this for a basic boss, you could end out with a template like this:
 			"1"
 			{
 				"attack_delay"	"0.11"
-				"attack_range"	"3600.0"
-				"attack_begin_range"	"420"
+				"attack_range"	"290.0"
+				"attack_begin_range"	"100"
 				"attack_damage"	"20.0"
 				"attack_damagetype"	"1048576"
 				"attack_punchvel"	"5 5 5"
