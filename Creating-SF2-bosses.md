@@ -565,6 +565,25 @@ Using all of this for a basic boss, you could end out with a template like this:
 ```
 Some of the stuff not mentioned here can be found in the profiles_documentation.
 
+## **Looping WAV files**
+Its no secret 99% of bosses uses looping chase and alert themes, and maybe visible themes, or maybe looping music themes. So this part explains the bare bones on how to get compressed looping themes. You need GoldWave by the way.
+
+To start off, we're gonna need the theme we're gonna loop, when you know your theme loops perfectly, you can start adding cue points. To add a cue point, go to the top of the window and look for the button called Cues which should be located just next to the Help button and looks like this.
+
+![cues](https://user-images.githubusercontent.com/42941613/86503959-184a6a80-bd68-11ea-996e-673204c4592a.jpg)
+
+If you want to preview looping themes, right click on the play buttons and check Loop. Each play button has their own default setting, the first one loops through everything regardless of selected, the second one only loops through the selected parts of the audio, and the last one kinda does the same as the first one, expect once you hit this whilst the audio is paused, it will continue from that point. If you want to change the settings of one of these play buttons, right click one of them and choose the option.
+
+Once inside of the cue point menu, press New... and give the cue point a name. The cool thing about cue points is they don't have to start at 0 seconds, they can start anywhere, as long as they loop perfectly or pretty well. To get the cue point where you want to, either you can type the position in, or you can set the start selection to where you want, the selection is basically the areas that have a blue background behind the wave form, unselected audio has a gray background and the audio wave form is darkened.
+
+Now all you need is one cue point, if the cue point doesn't start where you want it, press the Start button in the Edit Cue Point menu, and it will snap it to where the start of the audio selection is. We commonly name the cue point loop, so go ahead and input loop as the Name:. After thats done, press OK, close out of the Cue Points menu, and give it a listen if you want to make sure.
+
+![menu](https://user-images.githubusercontent.com/42941613/86503979-5c3d6f80-bd68-11ea-95e1-3fb4c6aad859.jpg)
+
+![loop](https://user-images.githubusercontent.com/42941613/86503982-6495aa80-bd68-11ea-9ce3-097aed55ec1a.jpg)
+
+Once you're happy with the theme, save it as a WAV file, but before you save it, go to Attributes... next to the Save button, scroll down until you see Microsoft ADPCM 44,100 kHz, 4 Bit, Stereo, 355 kbps and selected that. This will compress the WAV file down by around 60%. MP3s do not need this compression method. The difference between using WAVs for boss sounds and not themes is they follow the boss and not stay in one place unlike MP3s. At the end of the day, making boss sounds between MP3s or WAVs are completely up to you. Use this compression method for all WAV files.
+
 ## **Conclusion**
 More info should come in the future, but for now this is the basic stuff on how to make a working boss for your own server, take a look at profiles_documentation in the config files if you want a deep explanation of every SF2 Modified function. Have fun.
 
