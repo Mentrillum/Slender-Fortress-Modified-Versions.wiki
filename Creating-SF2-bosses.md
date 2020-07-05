@@ -108,7 +108,7 @@ Lets say you have some textures on a model that aren't from TF2 or HL2 by defaul
         "3"	"materials/models/boss/texture3"
 }
 ```
-The last important array is the download array, this basically tells the server to download any file that can't be caught by the mod_download or mat_download, this is useful for VMT files that have differing names to a VTF file, or even trying to download normal maps and specular maps. I wouldn't think about what they are. And heres a last example:
+The last important array is the download array, this basically tells the server to download any file that can't be caught by the mod_download or mat_download arrays, this is useful for VMT files that have differing names to a VTF file and vice versa, or even trying to download normal maps and specular maps. I wouldn't think about what they are. And heres a last example:
 ```
 "download"
 {
