@@ -145,6 +145,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Dead by Daylight Pyramid Head (Created by Astolfo Alter, model ported by Jmar, assets by Behaviour Interactive)](https://www.dropbox.com/s/p2ggxb6t66b86vn/Dead%20By%20Daylight%20Pyramid%20Head.zip?dl=0)
 
+[Queen Vanessa](https://www.dropbox.com/s/50k2lzc3srgluer/Queen%20Vanessa.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
