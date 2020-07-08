@@ -115,9 +115,9 @@ These maps don't exist in SF2 Modified, but you can make some in the upcoming Pr
 ![20200617085940_1](https://user-images.githubusercontent.com/42941613/84921866-df2cad80-b079-11ea-884c-f08c78d75089.jpg)
 
 ### **Boxing**
-These maps are similar to RAID, but the difference is you have to kill the main champion with your melee weapons and utility weapons like the lunchbox items, the banners, and the rechargeable throwable items. In 1.5.3.8, the utility items don't exist but in 1.5.4 this is set to exist. These are the smallest maps, consisting of the RED and BLU area being combined into 1 giant arena for RED players to fight and BLU players to watch the fight up close. Health kits are not as scarce as lets say Proxy Survival maps, and full health kits are usually ran on timers. The only map that uses this concept is Boxing Ring.
+These maps are similar to RAID, but the difference is you have to kill the main champion with your melee weapons and utility weapons like the lunchbox items, the banners, and the rechargeable throwable items. These are the smallest maps, consisting of the RED and BLU area being combined into 1 giant arena for RED players to fight and BLU players to watch the fight up close. Health kits are not as scarce as lets say Proxy Survival maps, and full health kits are usually ran on timers. The only map that uses this concept is Boxing Ring.
 
-![20200617085352_1](https://user-images.githubusercontent.com/42941613/84921603-8826d880-b079-11ea-86c1-99ee09791a60.jpg)
+![20200618135931_1](https://user-images.githubusercontent.com/42941613/86970983-3972d880-c125-11ea-95d3-4927dddac873.jpg)
 
 ### **Arena (Upcoming)**
 Arena is an upcoming map type that allows the plugin to spawn set bosses per wave or add conditions to the bosses per wave. Because its a work in progress, no maps use this logic, the closest you can get is Zen Arena and SJG Arena, where as the upcoming map for this gamemode is Renevant.
