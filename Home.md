@@ -147,6 +147,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Queen Vanessa](https://www.dropbox.com/s/50k2lzc3srgluer/Queen%20Vanessa.zip?dl=0)
 
+[The Neighbor (With traps)](https://www.dropbox.com/s/z1e55ai3rqorkn0/Neighbor.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
