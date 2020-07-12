@@ -149,6 +149,22 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [The Neighbor (With traps)](https://www.dropbox.com/s/z1e55ai3rqorkn0/Neighbor.zip?dl=0)
 
+[Bill Cipher Redux](https://www.dropbox.com/s/sjg9ko7jj2ehljx/Bill%20Cipher.zip?dl=0)
+
+[Bulldozer and Skulldozer](https://www.dropbox.com/s/c8c93n7364zgdue/Bulldozer%20and%20Skulldozer.zip?dl=0)
+
+[Cartoon Cat](https://www.dropbox.com/s/ny5pnyqmlf8qvtn/Cartoon%20Cat.zip?dl=0)
+
+[Flesher (SOMA)](https://www.dropbox.com/s/l90aiejuwaqyjld/Flesher.zip?dl=0)
+
+[Half-Life 2 D0g](https://www.dropbox.com/s/jej9d9gz8ktr46f/Half-Life%202%20D0g.zip?dl=0)
+
+[Handsome Jack](https://www.dropbox.com/s/mf4h2futypduczy/Handsome%20Jack.zip?dl=0)
+
+[Horseless Headless Horsemann Redux](https://www.dropbox.com/s/fj57llvt3xol7g3/Horseless%20Headless%20Horsemann.zip?dl=0)
+
+[Team Killer](https://www.dropbox.com/s/zmbp1h2uck0uo36/Team%20Killer.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
