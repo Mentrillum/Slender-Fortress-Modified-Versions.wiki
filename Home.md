@@ -165,6 +165,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Team Killer](https://www.dropbox.com/s/zmbp1h2uck0uo36/Team%20Killer.zip?dl=0)
 
+[Reinforced Blood Golem](https://www.dropbox.com/s/aqp4kyptoviva2q/Reinforced%20Blood%20Golem.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
