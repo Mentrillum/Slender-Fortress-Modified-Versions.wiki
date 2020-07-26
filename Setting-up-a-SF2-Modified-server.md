@@ -12,7 +12,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
 * [TF2 Items](https://builds.limetech.io/?p=tf2items)
-* [DHooks (Sourcemod 1.9 and 1.10](https://github.com/peace-maker/DHooks2/releases)
+* [DHooks (Sourcemod 1.10)](https://github.com/peace-maker/DHooks2/releases)
 * [Sourcepawn Navmesh](https://github.com/Kenzzer/sourcepawn-navmesh)
 * [Alternate download to Sourcepawn Navmesh (In case bosses crash the server when they try to move)](https://www.dropbox.com/s/v7a8psuqbpvln22/Sourcepawn%20Navmesh%20Alt.zip?dl=0)
 * [Collision Hooks (Maintained gamedata)](https://www.dropbox.com/s/60t4rqsd5893qwh/Collisionhooks.zip?dl=0)
