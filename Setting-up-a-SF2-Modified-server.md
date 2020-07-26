@@ -1,4 +1,4 @@
-As of 1.5.0, the tutorial became outdated to follow through, so this is a revised tutorial on how to install SF2 Modified using Sourcemod 1.9 and 1.10. This tutorial assumes you have Sourcemod 1.9 or 1.10 installed (Don't go above 1.10 nor below 1.9) and you have a understanding on how to install plugins.
+As of 1.5.0, the tutorial became outdated to follow through, so this is a revised tutorial on how to install SF2 Modified using Sourcemod 1.10. This tutorial assumes you have Sourcemod 1.10 installed (Don't go above nor below 1.10) and you have a understanding on how to install plugins.
 
 # **Installing the plugin:**
 
