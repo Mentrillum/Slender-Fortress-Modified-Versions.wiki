@@ -51,7 +51,7 @@ Custom music that will replace the default page music/ambience. This entity will
 
 ### **sf2_page_sound (ambient_generic)**
 
-The page sound that plays whenever a player picks up a page.
+The page sound that plays whenever a player picks up a page or a collectible.
 
 ### **sf2_onpagecount_# (logic_relay)**
 
@@ -127,7 +127,7 @@ A trigger which will act as a Player vs. Player zone. People will be able to kil
 
 A point that supports the automatic spawning feature of the Player vs. Player feature. Making multiple spawnpoints will make the game choose a random spawn point.
 
-# **Mini gamemode entities**
+# **Mini Gamemode Entities**
 
 ### **sf2_boxing_map (info_target)**
 
@@ -140,6 +140,18 @@ This tells SF2 that the map is considered a RAID map. When this is the case, all
 ### **sf2_survival_map (info_target)**
 
 This tells SF2 that the map is considered a Survival map. When this is the case, the escape timer will turn to "Survive" instead of "Escape", use sf2_survival_time_limit_# (info_target) to determine how long the survive timer lasts.
+
+# **Proxy Map Entities**
+
+### **sf2_proxy_spawnpoint (info_target)**
+
+When this is placed, proxies will no longer spawn around the closest player the gamemode chooses, instead proxies are now set to spawn at these spawnpoints, its best to allow more than one spawn point as spawn camping can be an issue despite the proxy bosses.
+
+# **Boxing Map Entities**
+
+### **sf2_logic_boss_rage_one (logic_relay)**
+
+Once a Boxing boss rages on the first phase, this entity gets triggered and all events that are set to be called on "Trigger" will be called. The same form of entities can be applied to sf2_logic_boss_rage_two and sf2_logic_boss_rage_three.
 
 # **Miscellaneous**
 **sf2_infiniteflashlight (info_target)**
