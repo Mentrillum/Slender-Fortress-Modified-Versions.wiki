@@ -7,6 +7,8 @@ Welcome to the Slender Fortress Modified wiki! Regarding setting up the plugin, 
 
 [Setting up basic SF2 maps](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Setting-up-basic-SF2-maps)
 
+[Part 2 of setting up maps](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Setting-up-basic-SF2-maps-Part-II-(The-entities))
+
 # **Information about the plugin:**
 [Console commands and variables](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Console-commands-and-variables)
 
