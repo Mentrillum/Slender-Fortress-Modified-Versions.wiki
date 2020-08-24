@@ -82,7 +82,7 @@ The music that will be used to play during the intro sequence. Self-explanatory 
 
 This entity's "Trigger" input will be called when the intro sequence starts. This can be used to trigger anything else that you may desire during the intro sequence.
 
-Escape Objective
+# **Escape Objective**
 ### **sf2_logic_escape (info_target)**
 
 If placed anywhere in the map, players will also be required to reach an exit from the map in order to win via the slender_escape_trigger entity. Also when all pages have been collected, this entity will call its FireUser1 input.
