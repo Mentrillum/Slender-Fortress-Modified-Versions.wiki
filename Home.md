@@ -125,7 +125,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Ethre (Created by Alphonse and Painkiller)](https://www.dropbox.com/s/5h6t7dacv47gq85/Ethre.zip?dl=0)
 
-[Hans Volter (Created by The Gaben and Painkiller, different from the Boxing variant)](https://www.dropbox.com/s/rdrlnyvoufvrcv9/Hans%20Volter.zip?dl=0)
+[Hans Volter (Created by The Gaben and Painkiller, different from the Boxing variant)](https://www.dropbox.com/s/099plh7eng8fykl/Hans%20Volter.zip?dl=0)
 
 [New Quadralex](https://www.dropbox.com/s/sivz7gnm1njvey0/Quadralex.zip?dl=0)
 
