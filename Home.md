@@ -169,6 +169,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Reinforced Blood Golem](https://www.dropbox.com/s/aqp4kyptoviva2q/Reinforced%20Blood%20Golem.zip?dl=0)
 
+[New Dr. Trager](https://www.dropbox.com/s/kgvtv9n64o4accz/Dr%20Trager.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
