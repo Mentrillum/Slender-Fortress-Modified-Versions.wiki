@@ -21,11 +21,15 @@ If in doubt about the parameters of a command while in-game, simply type in only
 | sm_sf2_boss_no_teleport | <bossindex> <0|1> | f | Allow/Disallow a boss from teleporting to playing team. |
 | sm_sf2_force_proxy | <name\|#userid> <bossindex> | f | Force a player from waiting team to be a proxy for a boss. |
 | sm_sf2_force_escape | <name\|#userid> | n | Force a player to escape. |
+| sm_sf2_set_difficulty | \<difficultyid\> | f | Forces a difficulty to be changed. |
+| sm_sf2_force_special_round | \<specialroundid\> | f | Forces a special round to be set for the next special round. |
 | sm_sf2nopoints | | n | Disallow client from being selected by the mod to play. |
 | sm_slender |  |  | Display an information menu on SF2 features. |
 | sm_sltutorial |  |  | (Disabled)Toggle sf2 tutorial for the player. |
 | sm_slupdate |  |  | Display SF2 update panel. |
 | sm_slpack |  |  | Display current loaded boss pack(if any). |
+| sm_slnextpack | | | Displays the next boss pack (If any). |
+| sm_slbosslist | | | Shows a menu of all currently loaded bosses. |
 | sm_slnext |  |  | Display current player queue. |
 | sm_slgroup |  |  | Display SF2 group control panel. |
 | sm_slgroupname | \<group name\> |  | Display SF2 group control panel. |
@@ -100,6 +104,8 @@ The following contents are console variables, which means they cannot be entered
 | sf2_player_infinite_blink_override | 0 | 1 = infinite blink, 0 = never have infinite blink, -1 = let the game choose. |
 | sf2_isboxingmap | 0 | Determines if the map should use the Boxing logic, never turn this on if the map is not made for Boxing. |
 | sf2_bosseschaseendlessly | 0 | This determines if bosses should chase endlessly, careful with this though. |
-| sf2_israidmap | 0 | Determines if the map should use the RAID logic, unlike Boxing, this one is mostly fine to use.
+| sf2_israidmap | 0 | Determines if the map should use the RAID logic, unlike Boxing, this one is mostly fine to use. |
 | sf2_issurvivalmap | 0 | Determines if the map is a survival map. |
+| sf2_isrenevantmap | 0 | Determines if the map should use the Renevant logic, should only be used for Survival like maps. |
 | sf2_survival_time_limit | 30 | Determines how long it takes before the survival time switches to the escape time. |
+| sf2_ignore_round_win_conditions | 0 | If set to 1, the round will not end when RED is eliminated. |
