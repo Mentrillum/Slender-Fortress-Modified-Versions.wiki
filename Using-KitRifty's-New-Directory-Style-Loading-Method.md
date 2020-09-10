@@ -8,7 +8,7 @@ This one is actually a hybrid, what I mean by this is you can use both the old a
 An example of the Core Pack with the new method.
 
 # **Other Boss Packs**
-Now this one you have to choose between which method you want to use, use the old method or use the new method, you cannot use both. To get a boss pack to use the new method, go into profiles_packs.cfg and go to the boss pack you want, in "file", remove the .cfg and then save the file. To get bosses to load for that pack, go to sourcemod/configs/sf2/profiles/packs and create a new file that matches the "file" key value. In that folder, this is where you store all bosses you want to load for the set boss pack. Once you have all of the bosses separated in configs assuming you switched from the old method to the new one, you can safely delete the boss pack config file.
+Now this one you have to choose between which method you want to use, use the old method or use the new method, you cannot use both. To get a boss pack to use the new method, go into profiles_packs.cfg and go to the boss pack you want, in "file", remove the .cfg and then save the file. To get bosses to load for that pack, go to sourcemod/configs/sf2/profiles/packs and create a new folder that matches the "file" key value. In that folder, this is where you store all bosses you want to load for the set boss pack. Once you have all of the bosses separated in configs assuming you switched from the old method to the new one, you can safely delete the boss pack config file.
 
 ![oldandnew](https://user-images.githubusercontent.com/42941613/92538604-f8b24100-f1f3-11ea-9ba8-4de7d25c993d.jpg)
 
