@@ -87,9 +87,9 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Broken v2 (Created by RedFox, updated by Mentrillum)](https://www.dropbox.com/s/gifj4ko3grku27z/Broken%20V2.zip?dl=0)
 
-[Boxing Ring v3 (Created by Demon Hamster Eating my Wafflez, Mentrillum, and The Gaben)](https://www.dropbox.com/s/jwrluwzlhwm9fcf/Boxing%20Ring%20v3.zip?dl=0)
+[Boxing Ring v3a (Created by Demon Hamster Eating my Wafflez, Mentrillum, and The Gaben)](https://www.dropbox.com/s/mrbgppabn906yfa/Boxing%20Ring%20V3A.zip?dl=0)
 
-[Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper and Jaraxxus downloads for them, KF2 Patriarch (Yes my own port), Hans Volter, and Spaghetti Shrek + Spaghetti Drek)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
+[Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper, Jaraxxus, and KF2 bosses downloads for them, and Spaghetti Shrek + Spaghetti Drek)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
 
 [Rage Sniper (From Freak Fortress 2, Boxing variant included)](https://www.dropbox.com/s/v2ciwvk1aiwjm0e/Rage%20Sniper.zip?dl=0)
 
@@ -145,7 +145,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Craig (Created by Painkiller)](https://www.dropbox.com/s/siz0xesf80g3nng/Craig.zip?dl=0)
 
-[KF2 Patriarch + King Fleshpound](https://www.dropbox.com/s/gvk86mojviphcgs/KF2%20Patriarch%20and%20King%20Fleshpound.zip?dl=0)
+[Killing Floor 2 Bosses (KF2 Patriarch, Hans Volter, and King Fleshpound)](https://www.dropbox.com/s/fdzhhaj6zr8h5gl/Killing%20Floor%202%20Bosses.zip?dl=0)
 
 [Dead by Daylight Pyramid Head (Created by Astolfo Alter, model ported by Jmar, assets by Behaviour Interactive)](https://www.dropbox.com/s/p2ggxb6t66b86vn/Dead%20By%20Daylight%20Pyramid%20Head.zip?dl=0)
 
@@ -172,6 +172,17 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Reinforced Blood Golem](https://www.dropbox.com/s/aqp4kyptoviva2q/Reinforced%20Blood%20Golem.zip?dl=0)
 
 [New Dr. Trager](https://www.dropbox.com/s/kgvtv9n64o4accz/Dr%20Trager.zip?dl=0)
+
+[Desecration B2B + The Ward R1A (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
+
+## **Halloween Content**
+***
+
+[Killing Floor 2 Halloween Bosses (The Count's Monster, Count Hans, and Swamp Monster King)](https://www.dropbox.com/s/lm9ktt6evbnl1cd/Killing%20Floor%202%20Halloween%20Bosses.zip?dl=0)
+
+[Hospice B6 Halloween + Arizona B1A Halloween (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
+
+[Boxing Ring V3A Halloween](https://www.dropbox.com/s/el67o4ro7owbnwp/Boxing%20Ring%20V3A%20Halloween.zip?dl=0)
 
 More should come soon...
 
