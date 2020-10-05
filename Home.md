@@ -184,6 +184,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Boxing Ring V3A Halloween](https://www.dropbox.com/s/el67o4ro7owbnwp/Boxing%20Ring%20V3A%20Halloween.zip?dl=0)
 
+[Industry B1 Halloween (By Alox)](https://www.dropbox.com/s/cd0smu3lu7cqc4n/Industry%20B1%20Halloween.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
