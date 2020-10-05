@@ -65,7 +65,7 @@ This will allow the boss name to show in the kill feed, its optional, but just a
 
 If all goes well and bosses do not crash your server when they first spawn, you're basically done with setting up SF2 Modified. Now if you want to, you can add more plugins to your server, one plugin you for sure cannot have is RTD if the bat spell roll is enabled, if it is and players use it on the boss, the server will instantly crash. Also, the Stamm Health Regeneration plugin extension is never required for proxies and Boxing maps, as its simply too overpowered. Anti-Fall damage should not be used as not only can you hear ghosts take fall damage, but bosses with a fall damage type won't kill you.
 
-You don't have to rely on public content yourself, you can actually make your own content yourself, a tutorial on how to make SF2 maps (Not maps in general) can be found here. Alternatively a tutorial for making bosses can be found here.
+You don't have to rely on public content yourself, you can actually make your own content yourself, a tutorial on how to make SF2 maps (Not maps in general) can be found [here](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Setting-up-basic-SF2-maps). Alternatively a tutorial for making bosses can be found [here](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/wiki/Creating-SF2-bosses).
 
 Have fun with the new version.
 
