@@ -12,7 +12,7 @@ Now you'll actually need a few files to make the most basic boss, a list of requ
 
 # **The config itself:**
 
-Ok, so to find where to add new bosses, you need to go into the server files tf2/tf/addons/sourcemod/configs/sf2/profiles.cfg and open the file up with Notepad++. Inside you will find 3 bosses, Slenderman, Rake, and Weeping Angels, as well as "Profiles" at the very top. I'll give a quick explanation on what each line does.
+Ok, so to find where to add new bosses, you need to go into the server files tf2/tf/addons/sourcemod/configs/sf2/profiles.cfg and open the file up with Notepad++. Inside you will find 4 bosses, Slenderman, Rake, Weeping Angels, and Hyper Snatcher, as well as "Profiles" at the very top. I'll give a quick explanation on what each line does.
 
 ## "Profiles"
 "Profiles" is absolutely required when making bosses packs or when making a new core pack, this is the first thing you should always add along with a open and closed curly brackets on each line, if none of this is present, the core pack and whatever pack is trying to load won't load.
