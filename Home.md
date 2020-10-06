@@ -89,7 +89,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Boxing Ring v3a (Created by Demon Hamster Eating my Wafflez, Mentrillum, and The Gaben)](https://www.dropbox.com/s/mrbgppabn906yfa/Boxing%20Ring%20V3A.zip?dl=0)
 
-[Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper, Jaraxxus, and KF2 bosses downloads for them, and Spaghetti Shrek + Spaghetti Drek)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
+[Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper, Jaraxxus, and KF2 bosses downloads for them, Spaghetti Shrek + Spaghetti Drek, and Hyper Argonite Giant + Hyper Argonite Magician)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
 
 [Rage Sniper (From Freak Fortress 2, Boxing variant included)](https://www.dropbox.com/s/v2ciwvk1aiwjm0e/Rage%20Sniper.zip?dl=0)
 
