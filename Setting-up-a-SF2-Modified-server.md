@@ -17,7 +17,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [Alternate download to Sourcepawn Navmesh (In case bosses crash the server when they try to move)](https://www.dropbox.com/s/v7a8psuqbpvln22/Sourcepawn%20Navmesh%20Alt.zip?dl=0)
 * [Collision Hooks (Maintained gamedata)](https://www.dropbox.com/s/60t4rqsd5893qwh/Collisionhooks.zip?dl=0)
 * [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
-* [Send Proxy Manager](https://github.com/akowald/sendproxy) Pick up the working inc file [here](https://github.com/SlidyBat/sendproxy/blob/master/addons/sourcemod/scripting/include/sendproxy.inc)
+* [Send Proxy Manager](https://github.com/akowald/sendproxy/releases/tag/v1.2) Pick up the working inc file [here](https://github.com/SlidyBat/sendproxy/blob/master/addons/sourcemod/scripting/include/sendproxy.inc)
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
 * [Native Votes](https://github.com/powerlord/sourcemod-nativevotes) Pick up the working inc file [here](https://github.com/Silenci0/UMC/blob/master/addons/sourcemod/scripting/include/nativevotes.inc)
 
