@@ -177,7 +177,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Aquatica (Created by Diviously/Galahad/Wendi)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
 
-[Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
+[Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1QjOD3xpxUYgUhS5hyeJ9bp5lWlJh41fD)
 
 ## **Halloween Content**
 ***
