@@ -175,7 +175,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Desecration B2B + The Ward R1A (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
 
-[Aquatica (Created by Diviously/Galahad/Wendi)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
+[Aquatica (Created by Diviously)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
 
 [Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1QjOD3xpxUYgUhS5hyeJ9bp5lWlJh41fD)
 
