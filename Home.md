@@ -179,6 +179,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1QjOD3xpxUYgUhS5hyeJ9bp5lWlJh41fD)
 
+[Frosty Sewer (Created by Alox)](https://www.dropbox.com/s/p94rd9duyurinux/slender_frosty_sewer_b1.zip?dl=0)
+
 [Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
 
 ## **Seasonal Content**
