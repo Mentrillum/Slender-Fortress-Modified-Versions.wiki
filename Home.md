@@ -179,7 +179,9 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1QjOD3xpxUYgUhS5hyeJ9bp5lWlJh41fD)
 
-## **Halloween Content**
+[Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
+
+## **Seasonal Content**
 ***
 
 [Killing Floor 2 Halloween Bosses (The Count's Monster, Count Hans, and Swamp Monster King)](https://www.dropbox.com/s/lm9ktt6evbnl1cd/Killing%20Floor%202%20Halloween%20Bosses.zip?dl=0)
@@ -189,6 +191,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Boxing Ring V3A Halloween](https://www.dropbox.com/s/ikomfubvp0mtcxx/Boxing%20Ring%20V3A%20Halloween.zip?dl=0)
 
 [Industry B1 Halloween (By Alox)](https://www.dropbox.com/s/cd0smu3lu7cqc4n/Industry%20B1%20Halloween.zip?dl=0)
+
+[Killing Floor 2 Christmas Bosses (Cyborg Santa, Twisted Santa Clone, King Nutcracker)](https://www.dropbox.com/s/1fb7qecgy7ljpsw/Killing%20Floor%202%20Christmas%20Bosses.zip?dl=0)
 
 More should come soon...
 
