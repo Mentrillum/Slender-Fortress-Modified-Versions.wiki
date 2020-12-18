@@ -179,7 +179,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1QjOD3xpxUYgUhS5hyeJ9bp5lWlJh41fD)
 
-[Frosty Sewer (Created by Alox)](https://www.dropbox.com/s/p94rd9duyurinux/slender_frosty_sewer_b1.zip?dl=0)
+[Frosty Sewer (Created by Alox)](https://www.dropbox.com/s/i59cwwoi1zeg9oa/slender_frosty_sewer_b2.zip?dl=0)
 
 [Dawn (Created by Alox)](https://www.dropbox.com/s/6toua8prldwfnq7/slender_dawn_b2c.zip?dl=0)
 
