@@ -175,15 +175,25 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Desecration B2B + The Ward R1A (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
 
-[Aquatica (Created by Diviously)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
+[Aquatica (Created by Diviously)](https://www.dropbox.com/s/rk9ozfptr8pne3o/Aquatica%20V5A.zip?dl=0)
 
-[Offices (Created by Diviously + Sterben | GunTheR)](https://drive.google.com/drive/folders/1QjOD3xpxUYgUhS5hyeJ9bp5lWlJh41fD)
+[Offices (Created by Diviously + Sterben | GunTheR)](https://www.dropbox.com/s/jt20yb9f07zfd5j/Offices%20V6A.zip?dl=0)
 
 [Frosty Sewer (Created by Alox)](https://www.dropbox.com/s/i59cwwoi1zeg9oa/slender_frosty_sewer_b2.zip?dl=0)
 
 [Dawn (Created by Alox)](https://www.dropbox.com/s/6toua8prldwfnq7/slender_dawn_b2c.zip?dl=0)
 
 [Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
+
+[League of Legends Sett (Plus Boxing variant) (Created by Diviously)](https://www.dropbox.com/s/uey4blv7lvd2sjd/Sett.zip?dl=0)
+
+[League of Legends Jhin (Created by Diviously)](https://www.dropbox.com/s/s2u0ukr86lt1yla/Jhin.zip?dl=0)
+
+[The Skeld (Created by Alox)](https://www.dropbox.com/s/qx8bow6og61blh6/Slender%20The%20Skeld.zip?dl=0)
+
+[Mario Circuit (Plus Kart Merasmus) (Created by Alox)](https://www.dropbox.com/s/hyn9z2lpt1yej1d/Slender%20Mario%20Circuit%201%20%2B%20Kart%20Merasmus.zip?dl=0)
+
+[Backrooms (Created by KanP + Diviously)](https://www.dropbox.com/s/jz1yc3g6gnch944/Backrooms%20R1.zip?dl=0)
 
 ## **Seasonal Content**
 ***
@@ -197,6 +207,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Industry B1 Halloween (By Alox)](https://www.dropbox.com/s/cd0smu3lu7cqc4n/Industry%20B1%20Halloween.zip?dl=0)
 
 [Killing Floor 2 Christmas Bosses (Cyborg Santa, Twisted Santa Clone, King Nutcracker)](https://www.dropbox.com/s/1fb7qecgy7ljpsw/Killing%20Floor%202%20Christmas%20Bosses.zip?dl=0)
+
+[Dark Candy Fiddlesticks (Created by Diviously)](https://www.dropbox.com/s/hn697znu1frmnt9/Fiddlesticks%20Christmas.zip?dl=0)
 
 More should come soon...
 
