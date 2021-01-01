@@ -199,7 +199,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Woormy Charles (Created by Dookster)](https://www.dropbox.com/sh/x1ascl4pisqloql/AAB9EM3m1udg9Lm-IxOzc-jha?dl=0)
 
-[Tinky Winky (Created by Painkiller76 + Astolfo Alter)](https://www.dropbox.com/s/jlqtdkemhlcvs31/Tinky%20Winky.zip?dl=0)
+[Tinky Winky (Created by Astolfo Alter)](https://www.dropbox.com/s/jlqtdkemhlcvs31/Tinky%20Winky.zip?dl=0)
 
 [Bowser's Castle (Created by Alox)](https://www.dropbox.com/s/roafkpb2rmnufzn/Slender%20Bowser%20Castle.zip?dl=0)
 
