@@ -175,13 +175,13 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Desecration B2B + The Ward R1A (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
 
-[Aquatica (Created by Diviously)](https://www.dropbox.com/s/rk9ozfptr8pne3o/Aquatica%20V5A.zip?dl=0)
+[Aquatica (Created by Diviously)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
 
 [Offices (Created by Diviously + Sterben | GunTheR)](https://www.dropbox.com/s/jt20yb9f07zfd5j/Offices%20V6A.zip?dl=0)
 
-[Frosty Sewer (Created by Alox)](https://www.dropbox.com/s/i59cwwoi1zeg9oa/slender_frosty_sewer_b2.zip?dl=0)
+[Frosty Sewer (Created by Alox)](https://drive.google.com/file/d/13gZHfQvMfjX29m-rxKqcAWTPpOEemBiW/view?usp=sharing)
 
-[Dawn (Created by Alox)](https://www.dropbox.com/s/6toua8prldwfnq7/slender_dawn_b2c.zip?dl=0)
+[Dawn of Time (Created by Alox)](https://drive.google.com/file/d/1A8I0A8GFsYEFJw8drIDHp4Kafta2q2mp/view?usp=sharing)
 
 [Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
 
@@ -189,9 +189,9 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [League of Legends Jhin (Created by Diviously)](https://www.dropbox.com/s/s2u0ukr86lt1yla/Jhin.zip?dl=0)
 
-[The Skeld (Created by Alox)](https://www.dropbox.com/s/qx8bow6og61blh6/Slender%20The%20Skeld.zip?dl=0)
+[The Skeld (Created by Alox)](https://drive.google.com/file/d/1bhLz7UqVH1n3HRXdBbDfUFcFufCOj9tu/view?usp=sharing)
 
-[Mario Circuit (Plus Kart Merasmus) (Created by Alox)](https://www.dropbox.com/s/hyn9z2lpt1yej1d/Slender%20Mario%20Circuit%201%20%2B%20Kart%20Merasmus.zip?dl=0)
+[Mario Circuit (Created by Alox)](https://drive.google.com/file/d/1FPGfiwJxN_ycJ7AdmtKi-OraMqZXRInz/view?usp=sharing)
 
 [Backrooms (Created by KanP + Diviously)](https://www.dropbox.com/s/jz1yc3g6gnch944/Backrooms%20R1.zip?dl=0)
 
@@ -201,7 +201,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Tinky Winky (Created by Astolfo Alter)](https://www.dropbox.com/s/jlqtdkemhlcvs31/Tinky%20Winky.zip?dl=0)
 
-[Bowser's Castle (Created by Alox)](https://www.dropbox.com/s/roafkpb2rmnufzn/Slender%20Bowser%20Castle.zip?dl=0)
+[Bowser's Castle (Created by Alox)](https://drive.google.com/file/d/1jyFJcujzA-VycQdANQGiPLVbnwA0X618/view?usp=sharing)
 
 ## **Seasonal Content**
 ***
