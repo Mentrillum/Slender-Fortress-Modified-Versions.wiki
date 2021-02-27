@@ -203,6 +203,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Bowser's Castle (Created by Alox)](https://drive.google.com/file/d/1jyFJcujzA-VycQdANQGiPLVbnwA0X618/view?usp=sharing)
 
+[Paranoia (Compatible for Modified, created by Astolfo Alter)](https://www.dropbox.com/s/36h8vcg6cwaw7pn/Paranoia.zip?dl=0)
+
 ## **Seasonal Content**
 ***
 
