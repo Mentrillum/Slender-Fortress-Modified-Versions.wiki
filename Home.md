@@ -205,6 +205,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Paranoia (Compatible for Modified, created by Astolfo Alter)](https://www.dropbox.com/s/lzoj3t00k8usrzj/Paranoia.zip?dl=0)
 
+[Specimen 12 (Created by Dookster)](https://www.dropbox.com/sh/ijjsgb73piql7n8/AAB9UW0-h_Z8MHB4VSZLHMima?dl=0)
+
 ## **Seasonal Content**
 ***
 
