@@ -18,6 +18,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [Steamtools](https://builds.limetech.io/?p=steamtools) (Pick up the working INC file [here](https://www.dropbox.com/s/5f1x3ya9nxqxqwn/Steamtools%20INC.zip?dl=0)) OR [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
 * [Native Votes](https://github.com/powerlord/sourcemod-nativevotes) (Pick up the working INC file [here](https://www.dropbox.com/s/j0qz4lg7u64gj17/Native%20Votes%20INC.zip?dl=0))
+* [CollisionHooks](https://www.dropbox.com/s/60t4rqsd5893qwh/Collisionhooks.zip?dl=0)
 
 **Plugin files**
 
