@@ -147,7 +147,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Killing Floor 2 Bosses (KF2 Patriarch, Hans Volter, and King Fleshpound)](https://www.dropbox.com/s/fdzhhaj6zr8h5gl/Killing%20Floor%202%20Bosses.zip?dl=0)
 
-[Dead by Daylight Pyramid Head (Created by Astolfo Alter, model ported by Jmar, assets by Behaviour Interactive)](https://www.dropbox.com/s/ngo35t4yfc9z5i6/executioner%20model%20difficulty%20update.zip?dl=0)
+[Dead by Daylight Pyramid Head (Created by Astolfo Alter, model ported by Jmar, assets by Behaviour Interactive)](https://www.dropbox.com/s/25wed7li21ez62n/Dead%20By%20Daylight%20Executioner.zip?dl=0)
 
 [Queen Vanessa](https://www.dropbox.com/s/50k2lzc3srgluer/Queen%20Vanessa.zip?dl=0)
 
