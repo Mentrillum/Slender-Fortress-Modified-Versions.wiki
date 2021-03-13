@@ -211,7 +211,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Manhunt Smileys (Created by Astolfo Alter)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
 
-[DOOM Eternal Maraduer](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
+[DOOM Eternal Marauder](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
 
 ## **Seasonal Content**
 ***
