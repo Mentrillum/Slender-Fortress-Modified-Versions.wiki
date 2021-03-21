@@ -181,7 +181,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Frosty Sewer (Created by Alox)](https://drive.google.com/file/d/13gZHfQvMfjX29m-rxKqcAWTPpOEemBiW/view?usp=sharing)
 
-[Dawn of Time (Created by Alox)](https://drive.google.com/file/d/1A8I0A8GFsYEFJw8drIDHp4Kafta2q2mp/view?usp=sharing)
+[Dawn of Time (Created by Alox)](https://drive.google.com/file/d/1g9wrGg63_m9_N5x-bMwd_FQC_-I_S9np/view?usp=sharing)
 
 [Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
 
@@ -212,6 +212,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Manhunt Smileys (Created by Astolfo Alter)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
 
 [DOOM Eternal Marauder](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
+
+[DOOM Hunter (Created by Alox)](https://drive.google.com/file/d/1yhpbYeyAC0oKas3BzyTdDW--vVosuRjS/view)
 
 ## **Seasonal Content**
 ***
