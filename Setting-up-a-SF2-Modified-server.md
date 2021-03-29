@@ -1,5 +1,16 @@
 As of 1.5.0, the tutorial became outdated to follow through, so this is a revised tutorial on how to install SF2 Modified using Sourcemod 1.10. This tutorial assumes you have Sourcemod 1.10 installed (Don't go above nor below 1.10) and you have a understanding on how to install plugins.
 
+# **INCOMPATIBLE PLUGINS**
+### These plugins either will break SF2M in it's state or will crash the server. DO NOT INSTALL THEM IF YOU'RE GOING TO INSTALL SF2M.
+
+* **Roll the Dice**
+
+* **Emotes**
+
+* **Stamm**
+
+* **Gravestone Markers**
+
 # **Installing the plugin:**
 
 **Operating system**
