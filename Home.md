@@ -230,6 +230,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Dark Candy Fiddlesticks (Created by Diviously)](https://www.dropbox.com/s/hn697znu1frmnt9/Fiddlesticks%20Christmas.zip?dl=0)
 
+[Gangsta Doctor](https://www.dropbox.com/s/5xnx9e05qnkkd4k/Gangsta%20Doctor.zip?dl=0)
+
 More should come soon...
 
 # **Special thanks:**
