@@ -203,8 +203,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Specimen 12 (Created by Dookster)](https://www.dropbox.com/sh/ijjsgb73piql7n8/AAB9UW0-h_Z8MHB4VSZLHMima?dl=0)
 
-[S.T.A.L.K.E.R Bandits (Created by Nameless)](https://drive.google.com/file/d/11090aPhjsjZRx-gRyjXmyakYCzuAynGg/view?usp=sharing)
-
 [Manhunt Smileys (Created by Astolfo Alter)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
 
 [DOOM Eternal Marauder](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
@@ -237,6 +235,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [The Monk](https://www.dropbox.com/s/fljzgae4ug9zfia/The%20Monk.zip?dl=0)
 
 [Painis Cupcake](https://www.dropbox.com/s/4332x0b58gywrcy/Painis%20Cupcake.zip?dl=0)
+
+[S.T.A.L.K.E.R Bandits (Created by Nameless)](https://drive.google.com/file/d/11090aPhjsjZRx-gRyjXmyakYCzuAynGg/view?usp=sharing)
 
 More should come soon...
 
