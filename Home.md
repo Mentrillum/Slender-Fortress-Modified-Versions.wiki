@@ -91,11 +91,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper, Jaraxxus, and KF2 bosses downloads for them, Spaghetti Shrek + Spaghetti Drek, and Hyper Argonite Giant + Hyper Argonite Magician)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
 
-[Rage Sniper (From Freak Fortress 2, Boxing variant included)](https://www.dropbox.com/s/v2ciwvk1aiwjm0e/Rage%20Sniper.zip?dl=0)
-
 [Jaraxxus (From World of Warcraft, Boxing variant included)](https://www.dropbox.com/s/rfm9916pj8acjtg/Lord%20Jaraxxus.zip?dl=0)
-
-[Armless (From dr_aconian and Found On the Tape)](https://www.dropbox.com/s/hsrb1y925uhliu3/Armless.zip?dl=0)
 
 [Insanity (From Outside In 2)](https://www.dropbox.com/s/w7uo8z77l6gu0wf/Insanity.zip?dl=0)
 
@@ -231,6 +227,16 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Dark Candy Fiddlesticks (Created by Diviously)](https://www.dropbox.com/s/hn697znu1frmnt9/Fiddlesticks%20Christmas.zip?dl=0)
 
 [Gangsta Doctor](https://www.dropbox.com/s/5xnx9e05qnkkd4k/Gangsta%20Doctor.zip?dl=0)
+
+[Rage Sniper (From Freak Fortress 2, Boxing variant included)](https://www.dropbox.com/s/v2ciwvk1aiwjm0e/Rage%20Sniper.zip?dl=0)
+
+[Armless (From dr_aconian and Found On the Tape)](https://www.dropbox.com/s/hsrb1y925uhliu3/Armless.zip?dl=0)
+
+[Seeman + Seeldier](https://www.dropbox.com/s/9f3fk7ocbn3jnue/Seeman%20%2B%20Seeldier.zip?dl=0)
+
+[The Monk](https://www.dropbox.com/s/fljzgae4ug9zfia/The%20Monk.zip?dl=0)
+
+[Painis Cupcake](https://www.dropbox.com/s/4332x0b58gywrcy/Painis%20Cupcake.zip?dl=0)
 
 More should come soon...
 
