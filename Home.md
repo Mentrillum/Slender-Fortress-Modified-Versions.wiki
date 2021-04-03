@@ -238,6 +238,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [S.T.A.L.K.E.R Bandits (Created by Nameless)](https://drive.google.com/file/d/11090aPhjsjZRx-gRyjXmyakYCzuAynGg/view?usp=sharing)
 
+[Deathrun (Created by Diviously and KanP)](https://drive.google.com/drive/folders/1RC4NKCoOLI11pe26wOsBOUr-RPYt9ObV)
+
 More should come soon...
 
 # **Special thanks:**
