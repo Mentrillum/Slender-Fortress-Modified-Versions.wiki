@@ -11,6 +11,8 @@ As of 1.5.0, the tutorial became outdated to follow through, so this is a revise
 
 * **Gravestone Markers**
 
+* **Store**
+
 # **Installing the plugin:**
 
 **Operating system**
