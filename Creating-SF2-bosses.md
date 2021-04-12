@@ -51,7 +51,7 @@ All decimal values means they are float values, any whole numbers are considered
 | "scare_radius" | 0.0 | How far a player must be in order to perform a scare sound | N/A | No |
 | "scare_cooldown" | 2.0 | How long before another scare sound can be played to the same player | N/A | No |
 | "search_range" | 1024.0 | How far the boss can see | N/A | No |
-| "search_sound_range" | 1024.0 | How far the boss can hear players | Sounds include footsteps, voices, or flashlights | No |
+| "search_sound_range" | 1024.0 | How far the boss can hear players | Sounds include footsteps, voices, flashlights, and weapons. | No |
 | "search_alert_gracetime" | 0.5 | How long a boss must be alerted before they can chase a player | N/A | No |
 | "search_alert_duration" | 5.0 | How long a boss can be alerted | N/A | No |
 | "search_chase_duration" | 10.0 | How long a boss can chase a player | N/A | No |
