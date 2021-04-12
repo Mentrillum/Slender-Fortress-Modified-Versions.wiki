@@ -585,6 +585,6 @@ Now all you need is one cue point, if the cue point doesn't start where you want
 Once you're happy with the theme, save it as a WAV file, but before you save it, go to Attributes... next to the Save button, scroll down until you see Microsoft ADPCM 44,100 kHz, 4 Bit, Stereo, 355 kbps and selected that. This will compress the WAV file down by around 60%. MP3s do not need this compression method. The difference between using WAVs for boss sounds and not themes is they follow the boss and not stay in one place unlike MP3s. At the end of the day, making boss sounds between MP3s or WAVs are completely up to you. Use this compression method for all WAV files.
 
 ## **Conclusion**
-More info should come in the future, but for now this is the basic stuff on how to make a working boss for your own server, take a look at profiles_documentation in the config files if you want a deep explanation of every SF2 Modified function. Have fun.
+More info should come in the future, but for now this is the basic stuff on how to make a working boss for your own server, take a look at [profiles_documentation](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/blob/master/addons/sourcemod/configs/sf2/profiles_documentation.cfg) in the config files if you want a deep explanation of every SF2 Modified function. Alternatively, check out the documentation by [Glubbable](https://github.com/Glubbable/Slender-Fortress-Documentation/blob/master/Boss%20Creation/profiles_documentation.cfg) if you want to make your boss exclusive to Glub's. Have fun.
 
 -Mentrillum
