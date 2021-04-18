@@ -240,6 +240,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [General Grievous + Battle Droids (Created by Diviously)](https://drive.google.com/drive/folders/1qnS76BSoBeNlaNLJ3weNFAiQOpGYl-ju)
 
+[Bearded Expense (Created by Astolfo Alter and Nameless)](https://www.dropbox.com/s/fobd5bq58d3lklj/Bearded%20Expense.zip?dl=0)
+
 [Deathrun (Created by Diviously and KanP)](https://drive.google.com/drive/folders/1RC4NKCoOLI11pe26wOsBOUr-RPYt9ObV)
 
 More should come soon...
