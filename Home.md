@@ -246,7 +246,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Deathrun (Created by Diviously and KanP)](https://drive.google.com/drive/folders/1RC4NKCoOLI11pe26wOsBOUr-RPYt9ObV)
 
-[SCP-087-B Polish Parody](https://www.dropbox.com/s/zove2g540i4gpmf/SCP-087-B%20Polish%20Parody.zip?dl=0)
+[SCP-087-B Polish Parody bosses](https://www.dropbox.com/s/zove2g540i4gpmf/SCP-087-B%20Polish%20Parody.zip?dl=0)
 
 More should come soon...
 
