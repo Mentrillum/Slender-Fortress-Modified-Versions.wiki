@@ -314,6 +314,6 @@ And the official servers of SF2 Modified for keeping the gamemode alive
 * **Russian Slender Fortress**
 * **Freaks n' Slender**
 * **Disc-FF**
-* **Exultia Community**
+* **Oasis TF**
 * **[NxN]Nameless' Korean SF2 Server**
 * **District: Zen**
