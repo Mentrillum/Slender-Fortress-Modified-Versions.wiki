@@ -193,8 +193,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Tinky Winky (Created by Astolfo Alter)](https://www.dropbox.com/s/jlqtdkemhlcvs31/Tinky%20Winky.zip?dl=0)
 
-[Bowser's Castle (Created by Alox)](https://drive.google.com/file/d/1jyFJcujzA-VycQdANQGiPLVbnwA0X618/view?usp=sharing)
-
 [Paranoia (Compatible for Modified, created by Astolfo Alter)](https://www.dropbox.com/s/p1da4w2mqnhf8de/Paranoia.zip?dl=0)
 
 [Manhunt Smileys (Created by Astolfo Alter)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
