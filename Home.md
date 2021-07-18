@@ -187,8 +187,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [The Skeld (Created by Alox)](https://drive.google.com/file/d/1bhLz7UqVH1n3HRXdBbDfUFcFufCOj9tu/view?usp=sharing)
 
-[Mario Circuit (Created by Alox)](https://drive.google.com/file/d/1FPGfiwJxN_ycJ7AdmtKi-OraMqZXRInz/view?usp=sharing)
-
 [Backrooms (Created by KanP + Diviously)](https://drive.google.com/drive/folders/1L77RT3MwEL7EqbFZPj7IFQufjs-TRLYf)
 
 [Memphis Tennessee (Created by Diviously)](https://www.dropbox.com/s/lqskbc8hfu35yc8/Memphis%20Tennessee.zip?dl=0)
