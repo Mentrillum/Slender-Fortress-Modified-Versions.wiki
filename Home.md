@@ -34,6 +34,12 @@ Welcome to the Slender Fortress Modified wiki! Regarding setting up the plugin, 
 ***
 Keep in mind some of these bosses may not work due to missing sounds or they're just flat out too easy to counter, in the future this all may be updated. Also, when downloading the map packs, make sure theres a navmesh included with the map you're wanting to add, otherwise you cannot add it (For example, Fright Yard). All downloads were taken from the New Versions, I can't manage them
 
+[Main Map Pack 1](https://www.dropbox.com/s/wliv3dl8byg8d4e/page_maps_part1.7z)
+
+[Main Map Pack 2](https://www.dropbox.com/s/45nl6bg78ul51aj/page_maps_part2.7z)
+
+[Navmeshes for Main Map Packs](https://www.dropbox.com/s/bcyxu5bmoj7rj4d/page_maps_nav.7z)
+
 [Special Map Pack](https://www.dropbox.com/s/fgvn8enrlwz74t3/special_maps.7z)
 
 [Navmeshes for Special Maps](https://www.dropbox.com/s/t2ss1tqfjeyk8x7/special_maps_nav.7z)
