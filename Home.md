@@ -312,3 +312,4 @@ And the official servers of SF2 Modified for keeping the gamemode alive
 * **Disc-FF**
 * **[NxN]Nameless' Korean SF2 Server**
 * **District: Zen**
+* **Nekoland**
