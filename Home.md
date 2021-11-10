@@ -91,55 +91,17 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Boxing Boss Pack (For Boxing Ring, Argonite Giant, Argonite Magician, see Rage Sniper, Jaraxxus, and KF2 bosses downloads for them, Spaghetti Shrek + Spaghetti Drek, and Hyper Argonite Giant + Hyper Argonite Magician)](https://www.dropbox.com/s/d1e97yc258r7nfg/Boxing%20Bosses.zip?dl=0)
 
-[Jaraxxus (From World of Warcraft, Boxing variant included)](https://www.dropbox.com/s/rfm9916pj8acjtg/Lord%20Jaraxxus.zip?dl=0)
+[Jaraxxus (From World of Warcraft, Boxing variant included)](https://www.dropbox.com/s/rfm9916pj8acjtg/Lord%20Jaraxxus.zip?dl=0) 
 
 [Insanity (From Outside In 2)](https://www.dropbox.com/s/w7uo8z77l6gu0wf/Insanity.zip?dl=0)
 
 [Snatcher (From A Hat in Time)](https://www.dropbox.com/s/k7hv2s6p8gpz14r/Snatcher.zip?dl=0)
 
-[Corrupted Woody and Corrupted Jessie](https://www.dropbox.com/s/fx8amte7ws7dv49/Corrupted%20Woody%20and%20Corrupted%20Jessie.zip?dl=0)
-
-[Doom's Guardian (Reworked)](https://www.dropbox.com/s/lraoji8okejwc5e/Doom%20Guardian.zip?dl=0)
-
 [New Chris Walker](https://www.dropbox.com/s/d4zput29te5nktd/Chris%20Walker.zip?dl=0)
-
-[Big Smoke (PainKiller's and Mentrillum's version)](https://www.dropbox.com/s/afjlej3hdhz834r/Big%20Smoke.zip?dl=0)
-
-[New Death Claw](https://www.dropbox.com/s/mgr33arjnhsq6dh/Death%20Claw.zip?dl=0)
 
 [New Rake](https://www.dropbox.com/s/y425o92a82achin/Rake.zip?dl=0)
 
-[Charlie Metson Jr.](https://www.dropbox.com/s/rdlqmj2mzo8tij9/Charlie%20Metson%20Jr.zip?dl=0)
-
-[Flesh Clown (Created by The Gaben, updated by PainKiller)](https://www.dropbox.com/s/876nbi0m403qqwv/Flesh%20Clown.zip?dl=0)
-
-[Marcus (Created by The Gaben, updated by PainKiller)](https://www.dropbox.com/s/0u293ra468oilr2/Marcus.zip?dl=0)
-
-[Chaos Insurgency Soldiers](https://www.dropbox.com/s/k4x7qeaw5hwi3ys/Chaos%20Insurgency%20Soldiers.zip?dl=0)
-
-[Slenderman and Kate](https://www.dropbox.com/s/rttfe9uyu270mit/Slenderman%20and%20Kate.zip?dl=0)
-
-[Cry of Fear's Sawrunner (Remade by Painkiller)](https://www.dropbox.com/s/xs5usjsx4rw2qyk/New%20Sawrunner.zip?dl=0)
-
-[Ethre (Created by Alphonse and Painkiller)](https://www.dropbox.com/s/5h6t7dacv47gq85/Ethre.zip?dl=0)
-
-[Hans Volter (Created by The Gaben and Painkiller, different from the Boxing variant)](https://www.dropbox.com/s/099plh7eng8fykl/Hans%20Volter.zip?dl=0)
-
-[New Quadralex](https://www.dropbox.com/s/sivz7gnm1njvey0/Quadralex.zip?dl=0)
-
-[BEN Drowned (Remade by Painkiller)](https://www.dropbox.com/s/gm4ed7kfnegjziq/BEN%20Drowned.zip?dl=0)
-
-[Bad Batter (Created by Alphonse and Painkiller)](https://www.dropbox.com/s/2jjpunmlncl2hr0/Bad%20Batter.zip?dl=0)
-
-[Guilt (Created by The Gaben, updated by Painkiller)](https://www.dropbox.com/s/hfb93cgesf0rncy/Guilt.zip?dl=0)
-
-[New Patriarch and Fleshpound](https://www.dropbox.com/s/f35o8ohcy16647y/Patriarch%20and%20Fleshpound.zip?dl=0)
-
-[New Frank Manera (Remade by Painkiller)](https://www.dropbox.com/s/vrihgs1ppdjnlhj/Frank%20Manera.zip?dl=0)
-
-[Squidward Suicide (Remade by Painkiller, originally from LRG)](https://www.dropbox.com/s/ih8ddh4iy2dxyzk/Squidward%20Suicide.zip?dl=0)
-
-[Craig (Created by Painkiller)](https://www.dropbox.com/s/siz0xesf80g3nng/Craig.zip?dl=0)
+[Hans Volter (Originally created by The Gaben, different from the Boxing variant)](https://www.dropbox.com/s/099plh7eng8fykl/Hans%20Volter.zip?dl=0)
 
 [Killing Floor 2 Bosses (KF2 Patriarch, Hans Volter, and King Fleshpound)](https://www.dropbox.com/s/fdzhhaj6zr8h5gl/Killing%20Floor%202%20Bosses.zip?dl=0)
 
@@ -175,17 +137,11 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Offices (Created by Diviously + Sterben | GunTheR)](https://www.dropbox.com/s/jt20yb9f07zfd5j/Offices%20V6A.zip?dl=0)
 
-[Frosty Sewer (Created by Alox)](https://drive.google.com/file/d/13gZHfQvMfjX29m-rxKqcAWTPpOEemBiW/view?usp=sharing)
-
-[Dawn of Time (Created by Alox)](https://drive.google.com/file/d/1g9wrGg63_m9_N5x-bMwd_FQC_-I_S9np/view?usp=sharing)
-
 [Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
 
 [League of Legends Sett (Plus Boxing variant) (Created by Diviously)](https://www.dropbox.com/s/uey4blv7lvd2sjd/Sett.zip?dl=0)
 
 [League of Legends Jhin (Created by Diviously)](https://www.dropbox.com/s/s2u0ukr86lt1yla/Jhin.zip?dl=0)
-
-[The Skeld (Created by Alox)](https://drive.google.com/file/d/1bhLz7UqVH1n3HRXdBbDfUFcFufCOj9tu/view?usp=sharing)
 
 [Backrooms (Created by KanP + Diviously)](https://drive.google.com/drive/folders/1L77RT3MwEL7EqbFZPj7IFQufjs-TRLYf)
 
@@ -198,8 +154,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Manhunt Smileys (Created by Astolfo Alter)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
 
 [DOOM Eternal Marauder](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
-
-[DOOM Hunter (Created by Alox)](https://drive.google.com/file/d/1yhpbYeyAC0oKas3BzyTdDW--vVosuRjS/view)
 
 [Junction (Created by FrostyHoneyJuicy. NOTE: If the server crashes randomly on here, try a different map version as the entity limit reaches when crashes happen)](https://tf2maps.net/downloads/slender_junction.11192/)
 
@@ -215,8 +169,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Hospice B6 Halloween + Arizona B1A Halloween (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
 
 [Boxing Ring V3A Halloween](https://www.dropbox.com/s/ikomfubvp0mtcxx/Boxing%20Ring%20V3A%20Halloween.zip?dl=0)
-
-[Industry B1 Halloween (By Alox)](https://www.dropbox.com/s/cd0smu3lu7cqc4n/Industry%20B1%20Halloween.zip?dl=0)
 
 [Killing Floor 2 Christmas Bosses (Cyborg Santa, Twisted Santa Clone, King Nutcracker)](https://www.dropbox.com/s/1fb7qecgy7ljpsw/Killing%20Floor%202%20Christmas%20Bosses.zip?dl=0)
 
@@ -294,11 +246,11 @@ And to all the people who volunteered to test this out from the beginning:
 
 **Kenzzer** - The main base of SF2 1.5.0.
 
-**_PainKiller76_** - Providing TONS of bosses for the gamemode, even more than what I had.
+**Spook** - Being that Bri'ish skeleton that helped DZ a lot.
 
 **[NxN]Nameless** - Bringing back a Korean SF2 server for long time Korean SF2 players to enjoy.
 
-**Odie** - Actually bringing awareness to servers with SF2 Modified, primarily the Russian SF2 server and Demon's SF2 Server.
+**Chillax** - Helping out with the map entities and other things.
 
 **Dookster** - Being an ideas man for SF2 Modified that was actually good, some of which were put into the main gamemode.
 
