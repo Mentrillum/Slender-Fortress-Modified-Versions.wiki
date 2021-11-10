@@ -93,19 +93,27 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Jaraxxus (From World of Warcraft, Boxing variant included)](https://www.dropbox.com/s/rfm9916pj8acjtg/Lord%20Jaraxxus.zip?dl=0) 
 
-[Insanity (From Outside In 2)](https://www.dropbox.com/s/w7uo8z77l6gu0wf/Insanity.zip?dl=0)
+[Huggy Wuggy](https://www.dropbox.com/s/avylrx2ms354v4n/Huggy%20Wuggy.zip?dl=0)
+
+[Insanity (2021)](https://www.dropbox.com/s/u2q98bsw8qa30iw/The%20Insanity.zip?dl=0)
 
 [Snatcher (From A Hat in Time)](https://www.dropbox.com/s/k7hv2s6p8gpz14r/Snatcher.zip?dl=0)
 
 [New Chris Walker](https://www.dropbox.com/s/d4zput29te5nktd/Chris%20Walker.zip?dl=0)
 
-[New Rake](https://www.dropbox.com/s/y425o92a82achin/Rake.zip?dl=0)
+[In Silence Rake](https://www.dropbox.com/s/2em5xas4sxf2b0y/In%20Silence%20Rake.zip?dl=0)
 
 [Hans Volter (Originally created by The Gaben, different from the Boxing variant)](https://www.dropbox.com/s/099plh7eng8fykl/Hans%20Volter.zip?dl=0)
 
 [Killing Floor 2 Bosses (KF2 Patriarch, Hans Volter, and King Fleshpound)](https://www.dropbox.com/s/fdzhhaj6zr8h5gl/Killing%20Floor%202%20Bosses.zip?dl=0)
 
+[Fiddlesticks](https://drive.google.com/drive/folders/1QDfeNPdtphPncBN9dBGK2zpKY1nr43RI)
+
+[Daisaku Kuze, Hiroki Awano & Keiji Shibusawa - Three Lieutenants of Tojo's Clan Dojima Family](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
+
 [Dead by Daylight Pyramid Head (Created by Astolfo Alter, model ported by Jmar, assets by Behaviour Interactive)](https://www.dropbox.com/s/25wed7li21ez62n/Dead%20By%20Daylight%20Executioner.zip?dl=0)
+
+[The Attraction](https://www.dropbox.com/s/81h46litiqo4kqd/The%20Attraction.zip?dl=0)
 
 [Queen Vanessa](https://www.dropbox.com/s/50k2lzc3srgluer/Queen%20Vanessa.zip?dl=0)
 
@@ -133,9 +141,11 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Desecration B2B + The Ward R1A (All by Rorek and Purple)](https://www.dropbox.com/s/9jdott0hyh5cupc/Rorek%27s%20Contributions.zip?dl=0)
 
-[Aquatica (Created by Diviously)](https://drive.google.com/drive/folders/1X9Qmvx5SRqQRHDof95z0npS3-BqN6yyk)
+[Aquatica (Created by Diviously)](https://www.dropbox.com/s/8wqffhx37fmyq03/slender_aquatica_classic3.zip?dl=0)
 
-[Offices (Created by Diviously + Sterben | GunTheR)](https://www.dropbox.com/s/jt20yb9f07zfd5j/Offices%20V6A.zip?dl=0)
+[Offices (Created by Diviously + Sterben | GunTheR)](https://www.dropbox.com/s/djuk9kuioqrs41y/slender_offices_r2.zip?dl=0)
+
+[Phoenix (Created by Diviously)](https://www.dropbox.com/s/xpta20os5ty8jyf/slender_phoenix_v2.zip?dl=0)
 
 [Hyper Snatcher + Absolute Snatcher + Cosmic Snatcher (MOD/ADMIN ONLY BOSSES)](https://www.dropbox.com/s/cmxcsa5k8rra762/Handsome%20Snatchers.zip?dl=0)
 
@@ -160,6 +170,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 [Shin Gojira (Created by Astolfo Alter)](https://www.dropbox.com/s/2unkdewlof48uf2/Gojira.zip?dl=0)
 
 [HER (Created by Dookster)](https://www.dropbox.com/sh/v60j1r8i91h6a1r/AABPACGLuvm8HU5t90P_cb9Qa?dl=0)
+
+[Galaxie-The-Fairy](https://www.dropbox.com/s/wupfbfqihplmuhg/Galaxie%20The%20Fairy.zip?dl=0)
 
 ## **Seasonal Content**
 ***
