@@ -268,7 +268,7 @@ And to all the people who volunteered to test this out from the beginning:
 
 **Cally3D** - For the amazing Insanity model.
 
-And the official servers of SF2 Modified for keeping the gamemode alive
+And the officially supported servers of SF2 Modified for keeping the gamemode alive
 * **Demon Hamster's SF2 Server**
 * **Munt's Korean SF2 Server**
 * **Russian Slender Fortress**
