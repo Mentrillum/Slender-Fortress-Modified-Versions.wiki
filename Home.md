@@ -173,6 +173,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Galaxie-The-Fairy](https://www.dropbox.com/s/wupfbfqihplmuhg/Galaxie%20The%20Fairy.zip?dl=0)
 
+[Monokuma](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
+
 ## **Seasonal Content**
 ***
 
