@@ -169,7 +169,7 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Shin Gojira (Created by Astolfo Alter)](https://www.dropbox.com/s/2unkdewlof48uf2/Gojira.zip?dl=0)
 
-[HER (Created by Dookster)](https://www.dropbox.com/sh/v60j1r8i91h6a1r/AABPACGLuvm8HU5t90P_cb9Qa?dl=0)
+[HER (Created by Dookster)](https://www.dropbox.com/sh/e2da7r5w68ajdpf/AAA49nnP1TOWzWlYIVKQsPCFa?dl=0)
 
 [Galaxie-The-Fairy](https://www.dropbox.com/s/wupfbfqihplmuhg/Galaxie%20The%20Fairy.zip?dl=0)
 
