@@ -175,6 +175,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Monokuma](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
 
+[Gate 3 (Created by meto)](https://drive.google.com/file/d/1t2HKntvf8T4UnJW3LysytO-pNCjWaYcW/view?usp=sharing)
+
 ## **Seasonal Content**
 ***
 
