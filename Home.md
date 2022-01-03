@@ -177,6 +177,15 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 [Gate 3 (Created by meto)](https://drive.google.com/file/d/1t2HKntvf8T4UnJW3LysytO-pNCjWaYcW/view?usp=sharing)
 
+[Doctor Otto "Octopus" Octavius (Created by Astolfo Alter)](https://www.dropbox.com/s/3t9nie65eotssal/Spider-Man%202%20Doctor%20Octopus.zip?dl=0 
+)
+
+[Claudia (Created by Astolfo Alter)](https://www.dropbox.com/s/hr61efmrfpjpylh/GOHOME%20-%20Claudia.zip?dl=0)
+
+[Hiroya Egashira A.K.A Mr. Shakedown (Created by Astolfo Alter)](https://www.dropbox.com/s/1gbh4idgwt9j5p4/Hiroya%20Egashira%20-%20Mr%20Shakedown.zip?dl=0)
+
+[The Emo Boys (Created by The Gaben)](https://mega.nz/file/nI0kxJLI#frBE6p2Vm9EZTyh904XSwAJQZ7Xwb49gbjfzsJfLQDk)
+
 ## **Seasonal Content**
 ***
 
