@@ -108,6 +108,10 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [meto - Gate 3](https://drive.google.com/file/d/1t2HKntvf8T4UnJW3LysytO-pNCjWaYcW/view?usp=sharing)
 
+[Alox - Dawn of Time](https://drive.google.com/file/d/1g9wrGg63_m9_N5x-bMwd_FQC_-I_S9np/view?usp=sharing)
+
+[Alox - Industry](https://drive.google.com/file/d/10UhB7ZHv5zJPXfDY7oLwlJBq3L_yVrQ7/view?usp=sharing)
+
 ### Bosses
 
 [Mentrillum - KF2 Boss Pack](https://www.dropbox.com/s/fdzhhaj6zr8h5gl/Killing%20Floor%202%20Bosses.zip?dl=0)
