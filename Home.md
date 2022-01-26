@@ -289,6 +289,8 @@ And to all the people who volunteered to test this out from the beginning.
 
 **Cally3D** - For the amazing Insanity model.
 
+**Diviously** - For editing wikis.
+
 And the officially supported servers of Modified Versions for keeping the gamemode alive.
 * **Team Demon Hamster**
 * **Munt's Korean SF2 Server**
