@@ -106,11 +106,11 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [FrostyHoneyJuicy - Junction (B1, B2, B3 Version according to entity amount)](https://tf2maps.net/downloads/slender_junction.11192/)
 
-[meto - Gate 3](https://drive.google.com/file/d/1t2HKntvf8T4UnJW3LysytO-pNCjWaYcW/view?usp=sharing)
+[meto - Gate 3 (B2 Version)](https://drive.google.com/file/d/1t2HKntvf8T4UnJW3LysytO-pNCjWaYcW/view?usp=sharing)
 
-[Alox - Dawn of Time](https://drive.google.com/file/d/1g9wrGg63_m9_N5x-bMwd_FQC_-I_S9np/view?usp=sharing)
+[Alox - Dawn of Time (V2 Version)](https://drive.google.com/file/d/1g9wrGg63_m9_N5x-bMwd_FQC_-I_S9np/view?usp=sharing)
 
-[Alox - Industry](https://drive.google.com/file/d/10UhB7ZHv5zJPXfDY7oLwlJBq3L_yVrQ7/view?usp=sharing)
+[Alox - Industry (B4A Version)](https://drive.google.com/file/d/10UhB7ZHv5zJPXfDY7oLwlJBq3L_yVrQ7/view?usp=sharing)
 
 ### Bosses
 
@@ -227,7 +227,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Nameless - Bandits (S.T.A.L.K.E.R)](https://drive.google.com/file/d/11090aPhjsjZRx-gRyjXmyakYCzuAynGg/view?usp=sharing)
 
-[Diviously - Memphis Tennessee (Sonic 06 Fandub](https://www.dropbox.com/s/lqskbc8hfu35yc8/Memphis%20Tennessee.zip?dl=0)
+[Diviously - Memphis Tennessee (Sonic 06 Fandub)](https://www.dropbox.com/s/lqskbc8hfu35yc8/Memphis%20Tennessee.zip?dl=0)
 
 More should come soon...
 
