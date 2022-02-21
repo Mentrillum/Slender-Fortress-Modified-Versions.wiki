@@ -301,4 +301,3 @@ And the officially supported servers of Modified Versions for keeping the gamemo
 * **Disc-FF**
 * **NxN Slender Fortress**
 * **District: Zen**
-* **Nekoland**
