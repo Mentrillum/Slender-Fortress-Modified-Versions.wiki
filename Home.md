@@ -144,6 +144,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [The Gaben - Emo Boys (PTSD)](https://mega.nz/file/nI0kxJLI#frBE6p2Vm9EZTyh904XSwAJQZ7Xwb49gbjfzsJfLQDk)
 
+[The Gaben - Sephiroth (Final Fantasy 7)](https://drive.google.com/file/d/1F9Owp-jks2ZtwNp0UfKfsPoa9ZZPovm8/view?usp=sharing)
+
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
 [Astolfo Alter - Pyramid Head (Dead by Daylight)](https://www.dropbox.com/s/25wed7li21ez62n/Dead%20By%20Daylight%20Executioner.zip?dl=0)
