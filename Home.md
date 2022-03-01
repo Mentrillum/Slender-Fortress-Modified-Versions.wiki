@@ -191,6 +191,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Page of Life - Monokuma](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
 
+[Smokey - Constructed Infected (SOMA)](https://mega.nz/file/WX5SBTKS#oT_1Kuj9Yh3p0c3f9DeO0_zxyVAr5h7qHe2veN3tsRI)
+
 ### Admin Content
 
 [Mentrillum - Galaxie The Fairy (Anti-Fun Squad)](https://www.dropbox.com/s/wupfbfqihplmuhg/Galaxie%20The%20Fairy.zip?dl=0)
