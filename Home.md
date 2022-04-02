@@ -144,7 +144,11 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [The Gaben - Emo Boys (PTSD)](https://mega.nz/file/nI0kxJLI#frBE6p2Vm9EZTyh904XSwAJQZ7Xwb49gbjfzsJfLQDk)
 
+[The Gaben - Albert Wesker (Resident Evil 5)](https://drive.google.com/file/d/1e4bGAIuGrPijngBtIhr0dPqQv7uJ2fqq/view?usp=sharing)
+
 [The Gaben - Sephiroth (Final Fantasy 7)](https://drive.google.com/file/d/1F9Owp-jks2ZtwNp0UfKfsPoa9ZZPovm8/view?usp=sharing)
+
+[The Gaben - Spaceland Gang (Call of Duty: Infinite Warfare)](https://drive.google.com/file/d/1Zy4yf9SKv6ZFNqcdUnVEbcDyGuhJg_dN/view?usp=sharing)
 
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
@@ -155,6 +159,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 [Astolfo Alter - Smileys (Manhunt)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
 
 [Astolfo Alter - Marauder (DOOM Eternal)](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
+
+[Astolfo Alter - Jason Voorhees (Friday the 13th)](https://www.dropbox.com/s/dt2d27uypykvo8j/Jason%20Voorhees.zip?dl=0)
 
 [Astolfo Alter - Godzilla (Shin Godzilla)](https://www.dropbox.com/s/2unkdewlof48uf2/Gojira.zip?dl=0)
 
