@@ -169,7 +169,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Astolfo Alter - Claudia (GOHOME)](https://www.dropbox.com/s/hr61efmrfpjpylh/GOHOME%20-%20Claudia.zip?dl=0)
 
-[Omi-Box, Astolfo Alter - Paranoia](https://www.dropbox.com/s/p1da4w2mqnhf8de/Paranoia.zip?dl=0)
+[Omi-Box, Astolfo Alter - Paranoia](https://www.dropbox.com/s/u6jtsbxyhj7lzsk/Paranoia.zip?dl=0)
 
 [Lunar Republic Gaming, Nameless - Bill Cipher (Gravity Falls)](https://www.dropbox.com/s/sjg9ko7jj2ehljx/Bill%20Cipher.zip?dl=0)
 
