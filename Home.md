@@ -195,7 +195,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Dookster - HER (IMSCARED)](https://www.dropbox.com/sh/e2da7r5w68ajdpf/AAA49nnP1TOWzWlYIVKQsPCFa?dl=0)
 
-[Page of Life - Monokuma](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
+[Page of Life - Monokuma (Danganronpa)](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
 
 [Smokey - Constructed Infected (SOMA)](https://mega.nz/file/WX5SBTKS#oT_1Kuj9Yh3p0c3f9DeO0_zxyVAr5h7qHe2veN3tsRI)
 
