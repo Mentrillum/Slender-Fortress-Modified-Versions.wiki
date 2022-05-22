@@ -23,7 +23,14 @@ If in doubt about the parameters of a command while in-game, simply type in only
 | sm_sf2_force_escape | <name\|#userid> | n | Force a player to escape. |
 | sm_sf2_set_difficulty | \<difficultyid\> | f | Forces a difficulty to be changed. |
 | sm_sf2_force_special_round | \<specialroundid\> | f | Forces a special round to be set for the next special round. |
+| sm_slgroupname | \<group name\> | f | Display SF2 group control panel. |
 | sm_sf2nopoints | | n | Disallow client from being selected by the mod to play. |
+| sm_sf2_toggle_boss_teleports | <0/1> | f | Sets the teleport state to all active bosses if they should teleport or not. |
+| sm_sf2_toggle_attack_waiters | <0/1> | f | Sets the attack waiter state to all active bosses. |
+| sm_sf2_kill_client | <name\|#userid> \<bossindex\> | f | Forcefully kills a player and makes the killer a determined boss index. |
+| sm_sf2_end_grace_period | | f | Ends the grace period if active. |
+| sm_sf2_reloadprofiles | | n | Reloads all config files. |
+| sm_sf2_eventmode | | h | Toggles on or off the round win conditions. |
 | sm_slender |  |  | Display an information menu on SF2 features. |
 | sm_sltutorial |  |  | (Disabled)Toggle sf2 tutorial for the player. |
 | sm_slupdate |  |  | Display SF2 update panel. |
@@ -32,12 +39,14 @@ If in doubt about the parameters of a command while in-game, simply type in only
 | sm_slbosslist | | | Shows a menu of all currently loaded bosses. |
 | sm_slnext |  |  | Display current player queue. |
 | sm_slgroup |  |  | Display SF2 group control panel. |
-| sm_slgroupname | \<group name\> |  | Display SF2 group control panel. |
 | sm_slghost |  |  | Toggle ghost mode (allow the player to watch the playing team). |
 | sm_slhelp |  |  | Display SF2 help panel. |
 | sm_slsettings |  |  | Display player's SF2 settings panel. |
 | sm_slcredits |  |  | Display SF2 credits panel. |
 | sm_flashlight |  |  | Toggle SF2 flashlight (bonded to right mouse click by default). |
+| sm_slafk | | | Toggles the AFK state allowing players to not get picked by red without needing to wait to be considered "afk". |
+| sm_slhud | | | Toggles a settings menu where it'll show you the HUD settings. |
+| +blink | | | Toggles the player's blink (bonded to right click by default). |
 | +sprint | | |	Toggle player's sprint (bonded to wheel mouse click by default). |
 
 # **Console variables (Cvars)**
@@ -109,3 +118,16 @@ The following contents are console variables, which means they cannot be entered
 | sf2_isrenevantmap | 0 | Determines if the map should use the Renevant logic, should only be used for Survival like maps. |
 | sf2_survival_time_limit | 30 | Determines how long it takes before the survival time switches to the escape time. |
 | sf2_ignore_round_win_conditions | 0 | If set to 1, the round will not end when RED is eliminated. |
+| sf2_ignore_red_player_death_team_switch | 0 | If set to 1, RED players will not switch back to the BLU team. |
+| sf2_enable_wall_hax | 0 | Enables/disables the Wall Hax special round without needing to turn on Wall Hax. This will not force the difficulty to Insane and will show player + boss outlines. |
+| sf2_player_afk_time | 60.0 | Amount of time before a player is considered AFK, set to 0 to disable. |
+| sf2_renevant_boss_default | Empty string | Determine what boss should spawn during the Single Boss wave, if nothing is inputted, Single Boss will not trigger. |
+| sf2_renevant_bossspawn_message | Empty string | This is what will be used as the spawn message for the Single Boss wave. |
+| sf2_slaughterrun_divide_time | 125.0 | Determines how much the average time should be divided by in Slaughter Run, the lower the number, the longer the bosses spawn. |
+| sf2_alternateconfigs | 0 | Set to 1 if the server should pick up the configs from data/. |
+| sf2_player_keep_weapons | 0 | Set to 1 if players can keep their non-melee weapons outside of PvP arenas. |
+| sf2_dont_touch_this | 0 | Seriously, do not touch this. |
+| sf2_enable_spectator | 0 | Determines if all spectator restrictions should be disabled. |
+| sf2_kill_feed_players | 0 | Uses players for kill feed when SourceTV is unavailable. |
+| sf2_default_legacy_hud | 0 | Set to 1 if the server should enable the legacy hud by default in their settings. |
+| sf2_default_boss_visibility | 0 | Sets the default visibility state for bosses before the CBaseNPC update to allow for easier/harder peeking, this does not affect bosses seeing through transparent surfaces like glass however. Keep in mind creators can override this value for specific bosses only. |
