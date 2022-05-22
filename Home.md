@@ -142,6 +142,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Mentrillum, The Gaben - Hans Volter (Killing Floor 2)](https://www.dropbox.com/s/099plh7eng8fykl/Hans%20Volter.zip?dl=0)
 
+[Mentrillum, Smokey - SCP-173 + SCP-106 + SCP-096 (SCP: Containment Breach Ultimate Edition)](https://mega.nz/file/kchw3SLQ#3YqX-5IHfIuCV6Em2WZ7rBqKHhhmV3LSe0k_XJr_ASY)
+
 [The Gaben - Emo Boys (PTSD)](https://mega.nz/file/nI0kxJLI#frBE6p2Vm9EZTyh904XSwAJQZ7Xwb49gbjfzsJfLQDk)
 
 [The Gaben - Albert Wesker (Resident Evil 5)](https://drive.google.com/file/d/1e4bGAIuGrPijngBtIhr0dPqQv7uJ2fqq/view?usp=sharing)
@@ -149,6 +151,10 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 [The Gaben - Sephiroth (Final Fantasy 7)](https://drive.google.com/file/d/1F9Owp-jks2ZtwNp0UfKfsPoa9ZZPovm8/view?usp=sharing)
 
 [The Gaben - Spaceland Gang (Call of Duty: Infinite Warfare)](https://drive.google.com/file/d/1Zy4yf9SKv6ZFNqcdUnVEbcDyGuhJg_dN/view?usp=sharing)
+
+[The Gaben - Betheal Representatives (Shin Megami Tensei V)](https://mega.nz/file/WZ021KRC#oIiaSKLnT8wgDHjSGYmGAvBS7I64_AbEWgmNdIXsqq8)
+
+[The Gaben - MLG Toliver Snipes (PTSD)](https://mega.nz/file/vYEVnYyK#DgV5o_3q2OWZZn1pA3p6Aj5oDkDFHyjS4s62Qh8mg7o)
 
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
@@ -168,6 +174,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 )
 
 [Astolfo Alter - Claudia (GOHOME)](https://www.dropbox.com/s/hr61efmrfpjpylh/GOHOME%20-%20Claudia.zip?dl=0)
+
+[Astolfo Alter - Shrek + Donkey (Shrek)](https://www.dropbox.com/s/bj2vf125sp4gt56/Shrek%20%2B%20Donkey.zip?dl=0)
 
 [Omi-Box, Astolfo Alter - Paranoia](https://www.dropbox.com/s/u6jtsbxyhj7lzsk/Paranoia.zip?dl=0)
 
@@ -198,6 +206,12 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 [Page of Life - Monokuma (Danganronpa)](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
 
 [Smokey - Constructed Infected (SOMA)](https://mega.nz/file/WX5SBTKS#oT_1Kuj9Yh3p0c3f9DeO0_zxyVAr5h7qHe2veN3tsRI)
+
+[Dookster, Smokey - Psychos + Goliath (Borderlands 2)[(https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
+
+[Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/m9wsiuz27hi5p2u/AACoKq_gOoYtNCqJD7J6augBa?dl=0)
+
+
 
 ### Admin Content
 
@@ -232,6 +246,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 [Mentrillum - Armless (Found on the Tape, dr_aconian)](https://www.dropbox.com/s/hsrb1y925uhliu3/Armless.zip?dl=0)
 
 [Mentrillum - Painis Cupcake](https://www.dropbox.com/s/4332x0b58gywrcy/Painis%20Cupcake.zip?dl=0)
+
+[Mentrillum - Obese and Shadow Man (Special Strike)](https://mega.nz/file/4QIRgT4J#WAyQuMKpaZ1VSGVIhA5o36906XUYDy8V-yj4LB0KAgA)
 
 [Astolfo Alter, Nameless - Bearded Expense](https://www.dropbox.com/s/fobd5bq58d3lklj/Bearded%20Expense.zip?dl=0)
 
