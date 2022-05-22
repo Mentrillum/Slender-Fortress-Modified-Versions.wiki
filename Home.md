@@ -207,7 +207,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Smokey - Constructed Infected (SOMA)](https://mega.nz/file/WX5SBTKS#oT_1Kuj9Yh3p0c3f9DeO0_zxyVAr5h7qHe2veN3tsRI)
 
-[Dookster, Smokey - Psychos + Goliath (Borderlands 2)[(https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
+[Dookster, Smokey - Psychos + Goliath (Borderlands 2)](https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
 
 [Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/m9wsiuz27hi5p2u/AACoKq_gOoYtNCqJD7J6augBa?dl=0)
 
