@@ -154,8 +154,6 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [The Gaben - Betheal Representatives (Shin Megami Tensei V)](https://mega.nz/file/WZ021KRC#oIiaSKLnT8wgDHjSGYmGAvBS7I64_AbEWgmNdIXsqq8)
 
-[The Gaben - MLG Toliver Snipes (PTSD)](https://mega.nz/file/vYEVnYyK#DgV5o_3q2OWZZn1pA3p6Aj5oDkDFHyjS4s62Qh8mg7o)
-
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
 [Astolfo Alter - Pyramid Head (Dead by Daylight)](https://www.dropbox.com/s/25wed7li21ez62n/Dead%20By%20Daylight%20Executioner.zip?dl=0)
@@ -211,13 +209,13 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/m9wsiuz27hi5p2u/AACoKq_gOoYtNCqJD7J6augBa?dl=0)
 
-
-
 ### Admin Content
 
 [Mentrillum - Galaxie The Fairy (Anti-Fun Squad)](https://mega.nz/file/RIJwlbJS#uu6nJkyek7IAlWasFoXEIfabNAGNH3SdNnCJ0-4Gbr8)
 
 [Astolfo Alter - Mr. Shakedown (Yakuza)](https://www.dropbox.com/s/1gbh4idgwt9j5p4/Hiroya%20Egashira%20-%20Mr%20Shakedown.zip?dl=0)
+
+[The Gaben - MLG Toliver Snipes (PTSD)](https://drive.google.com/file/d/1g74b3oeexOS74WRKxV5oFcig4_EcmOU7/view)
 
 ### Seasonal Maps
 
