@@ -215,7 +215,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 ### Admin Content
 
-[Mentrillum - Galaxie The Fairy (Anti-Fun Squad)](https://www.dropbox.com/s/wupfbfqihplmuhg/Galaxie%20The%20Fairy.zip?dl=0)
+[Mentrillum - Galaxie The Fairy (Anti-Fun Squad)](https://mega.nz/file/RIJwlbJS#uu6nJkyek7IAlWasFoXEIfabNAGNH3SdNnCJ0-4Gbr8)
 
 [Astolfo Alter - Mr. Shakedown (Yakuza)](https://www.dropbox.com/s/1gbh4idgwt9j5p4/Hiroya%20Egashira%20-%20Mr%20Shakedown.zip?dl=0)
 
