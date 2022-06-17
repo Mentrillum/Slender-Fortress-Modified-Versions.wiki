@@ -156,17 +156,17 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
-[Astolfo Alter - Pyramid Head (Dead by Daylight)](https://www.dropbox.com/s/25wed7li21ez62n/Dead%20By%20Daylight%20Executioner.zip?dl=0)
+[Astolfo Alter - Pyramid Head (Dead by Daylight)](https://www.dropbox.com/s/xg5pytykb6m9jg9/Dark%20Deception%20Executioner.zip?dl=0)
 
 [Astolfo Alter - Tinky Winky (Slendytubbies)](https://www.dropbox.com/s/jlqtdkemhlcvs31/Tinky%20Winky.zip?dl=0)
 
-[Astolfo Alter - Smileys (Manhunt)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
+[Astolfo Alter - Smileys (Manhunt)](https://www.dropbox.com/s/w5b2wzkmxbas6yg/Manhunt%20Smileys%20v2.zip?dl=0)
 
 [Astolfo Alter - Marauder (DOOM Eternal)](https://www.dropbox.com/s/hqdt29ywmdhqpja/Doom%20Eternal%20Marauder%20v2.zip?dl=0)
 
 [Astolfo Alter - Jason Voorhees (Friday the 13th)](https://www.dropbox.com/s/dt2d27uypykvo8j/Jason%20Voorhees.zip?dl=0)
 
-[Astolfo Alter - Godzilla (Shin Godzilla)](https://www.dropbox.com/s/2unkdewlof48uf2/Gojira.zip?dl=0)
+[Astolfo Alter - Godzilla (Shin Godzilla)](https://www.dropbox.com/s/bhpirin5j97xqdv/Gojira%20v2.zip?dl=0)
 
 [Astolfo Alter - Doctor Octopus (Spider Man)](https://www.dropbox.com/s/3t9nie65eotssal/Spider-Man%202%20Doctor%20Octopus.zip?dl=0 
 )
