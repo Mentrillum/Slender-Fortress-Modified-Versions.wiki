@@ -162,7 +162,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Astolfo Alter - Smileys (Manhunt)](https://www.dropbox.com/s/qfaes6c21udyw4z/Manhunt%20Smileys.zip?dl=0)
 
-[Astolfo Alter - Marauder (DOOM Eternal)](https://www.dropbox.com/s/25achr2drpxgkpf/Doom%20Eternal%20Marauder.zip?dl=0)
+[Astolfo Alter - Marauder (DOOM Eternal)](https://www.dropbox.com/s/hqdt29ywmdhqpja/Doom%20Eternal%20Marauder%20v2.zip?dl=0)
 
 [Astolfo Alter - Jason Voorhees (Friday the 13th)](https://www.dropbox.com/s/dt2d27uypykvo8j/Jason%20Voorhees.zip?dl=0)
 
