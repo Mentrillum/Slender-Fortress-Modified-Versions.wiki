@@ -24,7 +24,7 @@ So do you need Linux? Nope. The Windows build from our experiences is cross comp
 Slender Fortress Modified requires plugins and extensions for it to run, most of which you can easily grab but some of these have multiple downloads due to outdated gamedata or inc files. Without any one of these, you are unable to compile SF2 Modified.
 
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
-* [TF2 Items](https://builds.limetech.io/?p=tf2items)
+* [TF2 Items](https://builds.limetech.io/?p=tf2items) (Pick up the working gamedata file [here](https://github.com/asherkin/TF2Items/blob/master/tf2.items.txt))
 * [DHooks (Sourcemod 1.10, requires Version 2.2.0-detours14a or above)](https://github.com/peace-maker/DHooks2/releases)
 * [Steamtools](https://builds.limetech.io/?p=steamtools) (Pick up the working INC file [here](https://www.dropbox.com/s/5f1x3ya9nxqxqwn/Steamtools%20INC.zip?dl=0)) OR [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
