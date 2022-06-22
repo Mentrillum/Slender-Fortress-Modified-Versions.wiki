@@ -28,7 +28,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [DHooks (Sourcemod 1.10, requires Version 2.2.0-detours14a or above)](https://github.com/peace-maker/DHooks2/releases)
 * [Steamtools](https://builds.limetech.io/?p=steamtools) (Pick up the working INC file [here](https://www.dropbox.com/s/5f1x3ya9nxqxqwn/Steamtools%20INC.zip?dl=0)) OR [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
-* [Native Votes](https://github.com/powerlord/sourcemod-nativevotes) (Pick up the working INC file [here](https://www.dropbox.com/s/kpmk7154x2ry7rg/Nativevotes.zip?dl=0))
+* [Native Votes](https://github.com/nosoop/sourcemod-nativevotes/tree/multivotes)
 * [CollisionHooks](https://www.dropbox.com/s/60t4rqsd5893qwh/Collisionhooks.zip?dl=0)
 * [CBaseNPC](https://github.com/TF2-DMB/CBaseNPC/releases/tag/1.2.1.81)
 
