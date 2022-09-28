@@ -257,6 +257,10 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 More should come soon...
 
+# **Blacklisted Servers**
+
+**None, yay.**
+
 # **Special Thanks**
 ## **Legacy Versions**
 
