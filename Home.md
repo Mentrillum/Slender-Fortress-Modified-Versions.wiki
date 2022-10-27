@@ -154,6 +154,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [The Gaben - Betheal Representatives (Shin Megami Tensei V)](https://mega.nz/file/WZ021KRC#oIiaSKLnT8wgDHjSGYmGAvBS7I64_AbEWgmNdIXsqq8)
 
+[The Gaben - Torna (Xenoblade Chronicles 2)](https://drive.google.com/file/d/1Asokl-uxJcesYwweRKyKZvUyGRitAcnf/view?usp=sharing)
+
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
 [Astolfo Alter - Pyramid Head (Dead by Daylight)](https://www.dropbox.com/s/xg5pytykb6m9jg9/Dark%20Deception%20Executioner.zip?dl=0)
@@ -175,6 +177,14 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Astolfo Alter - Shrek + Donkey (Shrek)](https://www.dropbox.com/s/bj2vf125sp4gt56/Shrek%20%2B%20Donkey.zip?dl=0)
 
+[Astolfo Alter - Postal Dude (POSTAL)](https://www.dropbox.com/s/ro9eq0fxuw6ktac/Postal%20Dudes.zip?dl=0)
+
+[Astolfo Alter - Slenderman + Kate (Slender: The Arrival)](https://www.dropbox.com/s/rpkmz6nnkxblxqq/Slender%20Man%20and%20Kate%201.7.5.zip?dl=0)
+
+[Astolfo Alter - Mark Slenderman](https://www.dropbox.com/s/13tyi1vhd5v6rw0/Mark%20Slender%201.7.5.zip?dl=0)
+
+[Astolfo Alter - Driller Killer (Power Drill Massacre)](https://www.dropbox.com/s/dpikt63jd11poum/Driller%20Killer%201.7.5.zip?dl=0)
+
 [Omi-Box, Astolfo Alter - Paranoia](https://www.dropbox.com/s/u6jtsbxyhj7lzsk/Paranoia.zip?dl=0)
 
 [Lunar Republic Gaming, Nameless - Bill Cipher (Gravity Falls)](https://www.dropbox.com/s/sjg9ko7jj2ehljx/Bill%20Cipher.zip?dl=0)
@@ -193,6 +203,12 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Nameless - Horseless Headless Horsemann](https://www.dropbox.com/s/fj57llvt3xol7g3/Horseless%20Headless%20Horsemann.zip?dl=0)
 
+[Nameless - Cloaker (Payday 2)](https://drive.google.com/file/d/1sFYffCIudmZK9mXfuatTVaL2HvVgksry/view?usp=sharing)
+
+[Nameless - Lewis Pepper (Mystery Skulls)](https://drive.google.com/file/d/1wM6I0D7HAG4czuuhDb6BlTeXUb_ER_vc/view?usp=sharing)
+
+[Nameless - Neo Panzer Soldat (Call of Duty: Black Ops 3)](https://drive.google.com/file/d/1HDY_wcWss2Imy0NVwpcmIr8ylyb5G5ly/view?usp=sharing)
+
 [Diviously - Fiddlesticks (League of Legends)](https://drive.google.com/drive/folders/1QDfeNPdtphPncBN9dBGK2zpKY1nr43RI)
 
 [Diviously - Sett (League of Legends)](https://www.dropbox.com/s/uey4blv7lvd2sjd/Sett.zip?dl=0)
@@ -201,9 +217,21 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Dookster - HER (IMSCARED)](https://www.dropbox.com/sh/e2da7r5w68ajdpf/AAA49nnP1TOWzWlYIVKQsPCFa?dl=0)
 
+[Dookster - Agatha + Malak (Dark Deception)](https://www.dropbox.com/sh/h4l3sphahatv4nt/AAA_00kRnzqDdRfiCVmA7fGta?dl=0)
+
+[Dookster - The Addiction (Afraid of Monsters)](https://www.dropbox.com/sh/t2lp4m5lu93umyo/AADGG5ILVqSOzRi1N8u_LZrLa?dl=0)
+
+[Dookster - Book Simon (Cry of Fear)](https://www.dropbox.com/sh/cx7dlwskbxkbg1b/AAB7N8HxTV-BS2RUslsbQ9ENa?dl=0)
+
+[Dookster - The Trapper (Dead by Daylight)](https://www.dropbox.com/sh/6hwez0m2a5qunya/AADnxqtVYWujkWVrbK7fPvnsa?dl=0)
+
+[Dookster - Mewtwo (Pokemon)](https://www.dropbox.com/sh/8kky5fte7opfdbl/AADAnbjzh3CVHEynPdXrGkrwa?dl=0)
+
 [Page of Life - Monokuma (Danganronpa)](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
 
 [Smokey - Constructed Infected (SOMA)](https://mega.nz/file/WX5SBTKS#oT_1Kuj9Yh3p0c3f9DeO0_zxyVAr5h7qHe2veN3tsRI)
+
+[Juegos Pablo - Variants (Outlast)](https://www.dropbox.com/s/0nt7675xkzr050g/Outlast%20Patients%20Fix1.zip?dl=0)
 
 [Dookster, Smokey - Psychos + Goliath (Borderlands 2)](https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
 
@@ -246,6 +274,8 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 [Mentrillum - Painis Cupcake](https://www.dropbox.com/s/4332x0b58gywrcy/Painis%20Cupcake.zip?dl=0)
 
 [Mentrillum - Obese and Shadow Man (Special Strike)](https://mega.nz/file/4QIRgT4J#WAyQuMKpaZ1VSGVIhA5o36906XUYDy8V-yj4LB0KAgA)
+
+[Astolfo Alter - Rick Astley](https://www.dropbox.com/s/umol353808vdgyq/Rick%20Astley%201.7.5.zip?dl=0)
 
 [Astolfo Alter, Nameless - Bearded Expense](https://www.dropbox.com/s/fobd5bq58d3lklj/Bearded%20Expense.zip?dl=0)
 
