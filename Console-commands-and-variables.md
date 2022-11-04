@@ -80,7 +80,6 @@ The following contents are console variables, which means they cannot be entered
 | sf2_ghostmode_no_tolerance | 0 | If set on 1, it will instant kick out the client of the Ghost mode if the client has timed out. |
 | sf2_ghostmode_check_connection | 1 | Checks a player's connection while in Ghost Mode. If the check fails, the client is booted out of Ghost Mode and the action and client's SteamID is logged in the main SF2 log. |
 | sf2_ghostmode_connection_tolerance | 5.0 | If sf2_ghostmode_check_connection is set to 1 and the client has timed out for at least this amount of time, the client will be booted out of Ghost Mode. |
-| sf2_20dollarmode | 0 | Enable/Disable $20 mode. |
 | sf2_maxplayers | 6 | The maximum amount of players that can be in one round. The map will override this value if it has a custom players amount value. |
 | sf2_maxplayers_override | -1 | Overrides the maximum amount of players that can be in one round.(This will overrode map's value) |
 | sf2_anticamping_enabled | 1 | Enable/Disable anti-camping system for playing team. |
