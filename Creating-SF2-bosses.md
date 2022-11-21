@@ -12,19 +12,16 @@ Now you'll actually need a few files to make the most basic boss, a list of requ
 
 # **The config itself:**
 
-Ok, so to find where to add new bosses, you need to go into the server files tf2/tf/addons/sourcemod/configs/sf2/profiles.cfg and open the file up with Notepad++. Inside you will find 4 bosses, Slenderman, Rake, Weeping Angels, and Hyper Snatcher, as well as "Profiles" at the very top. I'll give a quick explanation on what each line does.
-
-## "Profiles"
-"Profiles" is absolutely required when making bosses packs or when making a new core pack, this is the first thing you should always add along with a open and closed curly brackets on each line, if none of this is present, the core pack and whatever pack is trying to load won't load.
+Ok, so to find where to add new bosses, you need to go into the server files tf2/tf/addons/sourcemod/configs/sf2/profiles/. Inside you will find 4 bosses, Slenderman, Rake, Weeping Angels, and Hyper Snatcher. I'll give a quick explanation on what each line does. All bosses must have their own separate config file. If you find a boss config that is severely outdated and doesn't work for SF2 or has multiple bosses bundled in them but somehow works on older patches, head to the [Config Rewriter](https://github.com/Mentrillum/Slender-Fortress-Config-Rewriter) and use it on those configs.
 
 ## "bossname"
-We're gonna use Slenderman as an example, "slenderman" is the profile name of the boss, basically what the plugin reads the profile as, its never a good idea to use special characters or spaces other than underscores. This to should be open and closed with curly brackets. If something goes wrong inside of this boss, then all bosses after this one will not load including the one with issues.
+We're gonna use Slenderman as an example, "slenderman" is the profile name of the boss, basically what the plugin reads the profile as, its never a good idea to use special characters or spaces other than underscores. This to should be open and closed with curly brackets. If something goes wrong inside of this boss, then this config will not load.
 
 ## **First functions with quotation marks**
 
-![config1](https://user-images.githubusercontent.com/42941613/84805709-8a296280-afb9-11ea-96b1-8fc8b65c9408.jpg)
+![config1](https://user-images.githubusercontent.com/42941613/203148051-7de4cb81-de56-4b61-a800-a890264aae29.PNG)
 
-So our first function is "name", this determines the actual name of the boss whenever it kills someone on the kill feed or if viewed via admin menu. "type" is the type of the boss, 0 is unusable, 1 is a statue boss, and 2 is the commonly used chaser boss. "model" determines the model directory of the boss, we'll get into how we precache this model later. "model_scale" is not required but determines the model scale of the boss, this will not affect the hitbox of the boss. "eyepos" determines visibility checks for the boss, commonly its 0 0 72 but you can experiment with this value a lot if you want to. "mins" and "maxs" shouldn't be worried about but should always be set to -16 -16 0 for "mins" and 16 16 64 for "maxs". "turnrate" is obsolete, use "acceleration" instead. "speed" determines how fast the boss runs. "speed_max" is the speed limit for the boss. "acceleration" determines how fast the boss can turn in degrees per second, keep in mind lower values make the bosses look like they are skating on ice. "walkspeed" determines how fast the boss will move whilst walking or being alerted. "walkspeed_max" is the speed limit for the boss when walking. "fov" determines the field of view of the boss in a circle, so 0 is when the boss can't see and 360 is when the boss can see all around itself. By default, bosses are always randomly selected. If you're curious about speed values about bosses, take a look at the chart of all class speeds on the TF2 Wiki [here](https://wiki.teamfortress.com/wiki/Classes#Speed).
+So our first function is "name", this determines the actual name of the boss whenever it kills someone on the kill feed or if viewed via admin menu. "type" is the type of the boss, 0 is unusable, 1 is a statue boss, and 2 is the commonly used chaser boss. "model" determines the model directory of the boss, we'll get into how we precache this model later. "model_scale" is not required but determines the model scale of the boss, this will not affect the hitbox of the boss. "eyepos" determines visibility checks for the boss, commonly its 0 0 72 but you can experiment with this value a lot if you want to. "mins" and "maxs" shouldn't be worried about however this pretty much judges where can a boss spawn (or in rare cases set the hitbox), by default a boss' hitbox mins and maxs value is -13 -13 0 and 13 13 72. "maxyawrate" determines the boss' turn speed which does affect visibility but does not affect pathing. "speed" determines how fast the boss runs. "speed_max" is the speed limit for the boss. "acceleration" determines how fast the boss can turn in degrees per second, keep in mind lower values make the bosses look like they are skating on ice. "walkspeed" determines how fast the boss will move whilst walking or being alerted. "walkspeed_max" is the speed limit for the boss when walking. "fov" determines the field of view of the boss in a circle, so 0 is when the boss can't see and 360 is when the boss can see all around itself. By default, bosses are always randomly selected. If you're curious about speed values about bosses, take a look at the chart of all class speeds on the TF2 Wiki [here](https://wiki.teamfortress.com/wiki/Classes#Speed).
 
 ## **Table of common functions**
 
@@ -50,21 +47,18 @@ All decimal values means they are float values, any whole numbers are considered
 | "static_rate_decay" | 0.0 | Determines the rate the static should decay, lower numbers are quicker | N/A | Yes "static_on_look" or "static_on_radius" |
 | "scare_radius" | 0.0 | How far a player must be in order to perform a scare sound | N/A | No |
 | "scare_cooldown" | 2.0 | How long before another scare sound can be played to the same player | N/A | No |
-| "search_range" | 1024.0 | How far the boss can see | N/A | No |
-| "search_sound_range" | 1024.0 | How far the boss can hear players | Sounds include footsteps, voices, flashlights, and weapons. | No |
-| "search_alert_gracetime" | 0.5 | How long a boss must be alerted before they can chase a player | N/A | No |
-| "search_alert_duration" | 5.0 | How long a boss can be alerted | N/A | No |
-| "search_chase_duration" | 10.0 | How long a boss can chase a player | N/A | No |
-| "search_chase_persistency_time_init" | 5.0 | Initial persistency duration when put into chase mode. | N/A | No |
-| "search_chase_persistency_time_add_newtarget" | 2.0 | How much time is added to persistency once a new target is given. | N/A | No
-| "search_chase_persistency_time_add_visible_min" | 0.05 | How much time is added per 0.1 seconds when the boss sees the player. | N/A | No |
-| "search_chase_persistency_time_add_visible_max" | 0.15 | How much time is added per 0.1 seconds when the boss sees the player. | N/A | No |
-| "search_chase_persistency_time_add_attack" | 2.0 | How much time is added when the boss attacks. | N/A | No |
-| "jump_speed" | 512.0 | How much velocity is applied upwards in a jump. Adds bosses walk speed as a speed boost. | N/A | No |
-| "airspeed" | 50.0 | Obsolete, don't use | N/A | No |
-| "stun_enabled" | 0 | Determines if a boss can be stunned | N/A | No |
+| "search_view_distance" | 1024.0 | How far the boss can see | N/A | No |
+| "hearing_range" | 1024.0 | How far the boss can hear players | Sounds include footsteps, voices, flashlights, and weapons. | No |
+| "alert_gracetime" | 0.5 | How long a boss must be alerted before they can chase a player | N/A | No |
+| "alert_duration" | 5.0 | How long a boss can be alerted | N/A | No |
+| "chase_duration" | 10.0 | How long a boss can chase a player | N/A | No |
+| "chase_persistency_time_init" | 5.0 | Initial persistency duration when put into chase mode. | N/A | No |
+| "chase_persistency_time_add_newtarget" | 2.0 | How much time is added to persistency once a new target is given. | N/A | No
+| "chase_persistency_time_add_visible_min" | 0.05 | How much time is added per 0.1 seconds when the boss sees the player. | N/A | No |
+| "chase_persistency_time_add_visible_max" | 0.15 | How much time is added per 0.1 seconds when the boss sees the player. | N/A | No |
+| "chase_persistency_time_add_attack" | 2.0 | How much time is added when the boss attacks. | N/A | No |
+| "stun_enabled" | 0 | Determines if a boss can be stunned, later you'll see how to implement stun durations | N/A | No |
 | "stun_health" | 0.0 | Determines how much stun health a boss has before they can be stunned | N/A | Yes "stun_enabled" |
-| "stun_duration" | 0.0 | Determines how long a boss can be stunned for | N/A | Yes "stun_enabled |
 | "stun_cooldown" | 3.5 | Determines how long a boss cannot be damaged nor stunned for | N/A | Yes "stun_enabled" |
 | "stun_damage_flashlight_enabled" | 0 | Determines if a boss can be flashlight stunned | This doesn't mean bosses are now invulnerable to melee attacks | Yes "stun_enabled" |
 | "stun_damage_flashlight" | 0.0 | How much damage a flashlight can do to a boss per 0.01 seconds, damage does not stack | N/A | Yes "stun_enabled" and "stun_damage_flashlight_enabled" |
@@ -78,9 +72,12 @@ You obviously want to precache your model and allow players to download the text
 ```
 "sound_scare_player"
 {
-	"1"	"slender/arrival/dramatic1b.mp3"
-	"2"	"slender/arrival/dramatic1c.mp3"
-	"3"	"slender/arrival/dramatic1d.mp3"
+        "paths"
+        {
+	        "1" "slender/arrival/dramatic1b.mp3"
+	        "2" "slender/arrival/dramatic1c.mp3"
+	        "3" "slender/arrival/dramatic1d.mp3"
+        }
 }
 ```
 These arrays tell the plugin to either do a for loop and load everything up or pick a random item from the array to do something like play a sound. Generally you can add more than 1 item to an array, but the only arrays you can't add multiple items are sound_chase_music, sound_chase_visible, sound_alert_music, sound_20dollars_music, sound_static, sound_static_loop_local, sound_static_shake_local, and sound_music. For the remaining arrays you can add more than 1 item onto it.
@@ -118,10 +115,6 @@ The last important array is the download array, this basically tells the server 
         "4"	"materials/models/boss/texture4.vmt"
 }
 ```
-On the documentation, if you want to use a specific sound for a boss based on what its meant to do, like lets say idle, it would be sound_idle. But lets say you implement the projectiles and want a custom shoot sound, that would be a single string that can still be downloaded by the server. Keep this one in mind, sound_ will always be an array, sounds that aren't sound_ are considered single strings. Single strings look like this, the process of making directories in arrays still apply:
-```
-"rocket_explode_sound"	"slender/patriarch/new/patriarch_rocket02.mp3"
-```
 
 All sound file arrays should **NEVER** start with sound/, as the game automatically reads sounds files from sound/, if you do put that in one of your sound items, then it will result in a download error.
 
@@ -137,16 +130,13 @@ Though sounds are optional, here are all of the usable sound arrays:
 * ``sound_chasingenemy`` - An array of sounds that'll play whenever the boss is chasing a player
 
 * ``sound_attackenemy`` - An array of sounds that'll play whenever the boss attacks a player
-     * ``sound_attackenemy_2`` - An array of sounds that'll play whenever the boss attacks a player using attack index 2, this requires multi_attack_sounds to be set to 1, sound_attackenemy will use attack index 1 if turned on. Replace the 2 with the attack index you want.
 
 * ``sound_hitenemy`` - An array of sounds that'll play whenever the boss hits a player
-     * ``sound_hitenemy_2`` - An array of sounds that'll play whenever the boss hits a player with attack index 2, this requires multi_hit_sounds to be set to 1, sound_hitenemy will use attack index 1 if turned on. Replace the 2 with the attack index you want.
 
 * ``sound_missenemy`` - An array of sounds that'll play whenever the boss misses the player with an attack
-     * ``sound_missenemy_2`` - An array of sounds that'll play whenever the boss misses the player with attack index 2, this requires multi_miss_sounds to be set to 1, sound_missenemy will use attack index 1 if turned on. Replace the 2 with the attack index you want.
 
 ## **Sound cooldowns**
-Sometimes we want our boss to have a cooldown of when they can emit voices (I.E idle sounds, alert sounds, and chase sounds), luckily theres a few functions you can use and its really easy to set up. To make a cooldown function, get the sound array name you want and make 2 name instances with the addition of _cooldown_min and _cooldown_max each. Then you can set the values to whatever you want. The sounds you can use are as followed:
+Sometimes we want our boss to have a cooldown of when they can emit voices (I.E idle sounds, alert sounds, and chase sounds), luckily theres a few functions you can use and its really easy to set up. To make a cooldown function, get the sound array name you want and make 2 name instances with the addition of cooldown_min and cooldown_max each. Then you can set the values to whatever you want. The sounds you can use are as followed:
 
 * sound_idle
 * sound_alertofenemy
@@ -154,28 +144,51 @@ Sometimes we want our boss to have a cooldown of when they can emit voices (I.E 
 * sound_chaseenemyinitial
 * sound_attackenemy
 * sound_stun
-* sound_attackenemy (Plus multi sounds)
+* sound_attackenemy
 * sound_attack_killed (Not sound_attack_killed_all and sound_attack_killed_client)
 
 An example can be shown here: 
 ```
-"sound_idle_cooldown_min"	"1.5"
-"sound_idle_cooldown_max"	"3.5"
-"sound_idle_volume"	"1.0"
+	"sound_idle"
+	{
+		"cooldown_min" "5.0"
+		"cooldown_max" "7.0"
 		
-"sound_alertofenemy_cooldown_min"	"1.5"
-"sound_alertofenemy_cooldown_max"	"3.5"
-"sound_alertofenemy_volume"	"1.0"
+		"paths"
+		{
+			"1" "slender/bosssound.mp3"
+		}
+	}
+	
+	"sound_alertofenemy"
+	{
+		"cooldown_min" "5.0"
+		"cooldown_max" "7.0"
+		
+		"paths"
+		{
+			"1" "slender/bosssound.mp3"
+		}
+	}
 
-"sound_chasingenemy_cooldown_min"	"1.0"
-"sound_chasingenemy_cooldown_max"	"3.0"
-"sound_chasingenemy_volume"	"1.0"
+	"sound_chasingenemy"
+	{
+		"cooldown_min" "5.0"
+		"cooldown_max" "7.0"
+		
+		"paths"
+		{
+			"1" "slender/bosssound.mp3"
+		}
+	}
 ```
 
-All cooldown min and max values are set to 1.5 by default. A side note, _volume determines the volume of the sound, this should never be above 1.0 and below 0.0.
+All cooldown min and max values are set to 1.5 by default.
+
+Other sub key values include "volume" which determines all sounds volume (and yes, you can go above 1.0), "channel" which determines the sound channel, "level" which determines how far a sound can reach, "flags" which determine the sound flags (no one is sure what this could be used for), "pitch" which determines all sounds' pitch, "pitch_random_min" and "pitch_random_max" which randomly pick a pitch between the two values, "radius" (exclusive for music themes) determines how far a music can reach a player, and "chance" (voices exclusive) which determines the chance a sound section will be used.
 
 ## **Animations**
-What serious boss is without animations? I don't know, Slenderman. But do you want a boss to look like Slenderman every time? I don't think so. So in 1.5.3.8 and above, its recommended to use the new animation system, which determines multiple animations can be played based on the boss' state whether that'd be idling, walking, running, being stunned, or attacking (This is based off the attack number). A maximum of 8 animations can be used per section. The section names are as followed:
+What serious boss is without animations? I don't know, Slenderman. But do you want a boss to look like Slenderman every time? I don't think so. So in 1.7.5 and above, its needed to use the new animation system, which determines multiple animations can be played based on the boss' state whether that'd be idling, walking, running, being stunned, or attacking (This is based off the attack number). There really is no limit on how many animations can be used aside from the attacks which is 32.
 
 * **idle**
 * **walk**
@@ -183,8 +196,15 @@ What serious boss is without animations? I don't know, Slenderman. But do you wa
 * **run**
 * **attack**
 * **stun**
-* **rage** (The boss must be a Boxing boss and must be on Boxing Ring to work
+* **rage** (The boss must be a Boxing boss and must be on a boxing map to work)
 * **chaseinitial** (Requires more key values to use this)
+* **shoot** (Requires a key value to use this)
+* **spawn** (Requires a key value)
+* **fleestart** (The boss must be a Boxing boss and must be on a boxing map to work, also requires more key values)
+* **heal** (Same as fleestart)
+* **deathcam**
+* **crawlwalk** (Requires key values)
+* **crawlrun** (Same as crawlwalk)
 
 The code follows as this:
 ```
@@ -194,14 +214,14 @@ The code follows as this:
 	{
 		"1"
 		{
-			"animation_idle"	"idle"
-			"animation_idle_playbackrate"	"1.0"
+			"name" "idle"
+			"playbackrate" "1.0"
 		}
 
 		"2"
 		{
-			"animation_idle"	"idle_angry"
-			"animation_idle_playbackrate"	"1.0"
+			"name" "idle_angry"
+			"playbackrate" "1.0"
 		}
 	}
 
@@ -209,8 +229,8 @@ The code follows as this:
 	{
 		"1"
 		{
-			"animation_walk"	"walk_all"
-			"animation_walk_playbackrate"	"1.5"
+			"name" "walk_all"
+			"playbackrate" "1.5"
 		}
 	}
 
@@ -218,8 +238,8 @@ The code follows as this:
 	{
 		"1"
 		{
-			"animation_run"		"Run"
-			"animation_run_playbackrate"	"1.5"
+			"name" "Run"
+			"playbackrate" "1.5"
 		}
 	}
 
@@ -227,8 +247,9 @@ The code follows as this:
 	{
 		"1"
 		{
-			"animation_stun"	"BR2_Roar"
-			"animation_stun_playbackrate"	"0.75" 
+			"name" "BR2_Roar"
+			"playbackrate" "0.75"
+			"duration" "1.5"
 		}
 	}
 
@@ -236,53 +257,56 @@ The code follows as this:
 	{
 		"1" 
 		{
-			"animation_attack"	"Melee"
-			"animation_attack_playbackrate"	"1.5"
+			"name"	"Melee"
+			"playbackrate"	"1.5"
 		}
 
 		"2"
 		{
-			"animation_attack"	"BR2_Attack"
-			"animation_attack_playbackrate"	"2.15"
+			"name"	"BR2_Attack"
+			"playbackrate"	"2.15"
 		}
 	}
 }
 ```
-Adding the rage, chase initial, and walk alert sections should be pretty easy, just make sure the animations are the exact name otherwise the animation just won't play. Following this, if your model has 9-way animations (I.E the TF2 character's run animation), you can very well use that even on Windows operating systems, just don't go overboard with FF2 bosses.
+Adding other sections should be pretty easy, just follow the same format as the other sound sections. Following this, if your model has 9-way animations (I.E the TF2 character's run animation), you can very well use that even on Windows operating systems, just don't go overboard with FF2 bosses.
+
+Certain animation sections (those being "stun", "chaseinitial", "rage", "spawn", "fleestart", and "heal") require the "duration" key value to determine how long the animation will take before going out of one of these states.
 
 ## **Boss attacking**
-Maybe you want your boss to attack, and if you do, this section shows you how to achieve that. So we need to create a new data panel that is based off attacks, each attack index is based on the attack animation index, so if its attack index 1, it runs off attack animation index 1, if its 4, it'll do attack animation 4, and so on and so forth.
+Maybe you want your boss to attack, and if you do, this section shows you how to achieve that. So we need to create a new data panel that is based off attacks, each attack index is based on the attack animation index, so if its attack index 1, it runs off attack animation index 1, if its 4, it'll do attack animation 4, and so on and so forth. The maximum number of attacks a boss can have is 32, and this way of making attacks is needed after 1.7.5.
 ```
 "attacks"
 {
 	"1"
 	{
-		"attack_delay"	"0.0"
-		"attack_range"	"100.0"
-		"attack_begin_range"	"75" // Closer Attacks have priority.
-		"attack_damage"	"5.0"
-		"attack_damagetype"	"1048576"
-		"attack_punchvel"	"60 60 1"
-		"attack_endafter" "0.1"
-		"attack_spread"	"45"
-		"attack_cooldown"	"1.0" // Unless they are on cooldown. Use this if you have multiple attacks.
+		"delay"	"0.0"
+		"range"	"100.0"
+		"begin_range" "75" // Closer Attacks have priority.
+		"damage" "5.0"
+		"damagetype" "1048576"
+		"punchvel" "60 60 1"
+		"duration" "0.1"
+		"spread" "45"
+		"cooldown" "1.0" // Unless they are on cooldown.
 	}
 
 	"2"
 	{
-		"attack_delay"	"0.10"
-		"attack_range"	"200.0"
-		"attack_begin_range"	"100"
-		"attack_damage"	"10.0"
-		"attack_damagetype"	"1048576"
-		"attack_punchvel"	"60 60 1"
-		"attack_endafter" "0.50"
-		"attack_spread"	"90"
-		"attack_cooldown"	"2.0"
+		"delay"	"0.10"
+		"range"	"200.0"
+		"begin_range" "100"
+		"damage" "10.0"
+		"damagetype" "1048576"
+		"punchvel" "60 60 1"
+		"duration" "0.60"
+		"spread" "90"
 	}	
 }
 ```
-One of these functions you can use is attack repeating, all you have to do is set the delay you want then multiply the delay by however many times you want the boss to hit the player and put the result in attack_endafter, so if you want the boss to hit the player 3 times, multiply attack_delay by 3 and put the result in attack_endafter.
+One of these functions you can use is attack repeating, all you have to do is set the delay you want then multiply the delay by however many times you want the boss to hit the player plus the initial "delay" and put the result in "duration", so if you want the boss to hit the player 3 times, multiply "delay" by 3, add "delay" to the result and put the result in "duration".
+
+To figure out "damagetype", see the [Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Damage_types) for more information. To combine damage types (for instance crit explosive damage), add the bit values together and put the result in "damagetype".
 
 ## **Kill cam/kill on touch bosses**
 Maybe you want a boss to kill on touch, or have a death cam whenever the boss touches you or you receive enough static. Another chart can be seen to make a boss like that
@@ -314,254 +338,284 @@ With hit and run bosses, you can allow them to have an overlay whenever they tel
 ## **Boss example**
 Using all of this for a basic boss, you could end out with a template like this:
 ```
-	"bossprofilename"
+"bossprofilename"
+{
+	"name" "Boss name"
+	"type" "2"
+	"speed" "300.0"
+	"acceleration" "5000.0"
+	"speed_max" "400.0"
+	"walkspeed" "50.0"
+	"walkspeed_max"	"100.0"
+	"model"	"models/bossmodel.mdl"
+	"model_scale" "1.0"
+	"eye_pos" "0 0 72"
+	"mins" "-16 -16 0"
+	"maxs" "16 16 64"
+	"fov" "140"
+
+	"enable_random_selection" "1"
+
+	"copy" "1"
+	"copy_max" "1"
+
+	"teleport_time_min" "5.0"
+	"teleport_time_max" "9.0"
+	"teleport_range_min" "325.0"
+	"teleport_range_max" "1024.0"
+	"teleport_target_rest_period" "15.0"
+	"teleport_target_persistency_period" "13.0"
+	"teleport_target_stress_min" "0.2"
+	"teleport_target_stress_max" "0.9"
+	"teleport_type"	"2"
+
+	"static_on_look" "0"
+	"static_on_look_gracetime" "1.0"
+	"static_on_radius" "0"
+	"static_rate" "0.75"
+	"static_rate_decay" "0.4"
+	"static_radius"	"200.0"
+	"scare_radius" "400.0"
+	"scare_cooldown" "4.0"
+
+	"search_view_distance" "1024.0"
+	"hearing_radius" "1024.0"
+	"alert_gracetime" "1.0"
+	"alert_duration" "5.0"
+	"chase_duration" "10.0"
+	"chase_persistency_time_init" "5.0"
+	"chase_persistency_time_add_newtarget" "2.0"
+	"chase_persistency_time_add_visible_min" "0.05"
+	"chase_persistency_time_add_visible_max" "0.15"
+	"chase_persistency_time_add_attack" "2.0"
+
+	"wake_radius" "150.0"
+
+	"wander_move" "1"
+
+	"idle_lifetime"	"8.0"
+
+	"stun_enabled" "1"
+	"stun_health" "100"
+	"stun_cooldown" "3.5"
+		
+	"attacks"
 	{
-		"name"	"Boss name"
-		"type"	"2"
-		"speed"	"300.0"
-		"acceleration"	"5000.0"
-		"speed_max"	"400.0"
-		"walkspeed"	"50.0"
-		"walkspeed_max"	"100.0"
-		"model"	"models/bossmodel.mdl"
-		"model_scale"	"1.0"
-		"eye_pos"	"0 0 72"
-		"mins"	"-16 -16 0"
-		"maxs"	"16 16 64"
-		"fov"	"140"
+		"1"
+		{
+			"delay"	"0.11"
+			"range"	"290.0"
+			"begin_range" "100"
+			"damage" "20.0"
+			"damagetype" "1048576"
+			"punchvel" "5 5 5"
+			"duration" "0.35"
+			"spread" "60"
+		}	
+	}
 
-		"enable_random_selection"	"1"
-		
-		"copy" "1"
-		"copy_max"	"1"
-		
-		"teleport_time_min"	"5.0"
-		"teleport_time_max"	"9.0"
-		"teleport_range_min"	"325.0"
-		"teleport_range_max"	"1024.0"
-		"teleport_target_rest_period"	"15.0"
-		"teleport_target_persistency_period"	"13.0"
-		"teleport_target_stress_min"	"0.2"
-		"teleport_target_stress_max"	"0.9"
-		"teleport_type"	"2"
-		
-		"static_on_look"	"0"
-		"static_on_look_gracetime"	"1.0"
-		"static_on_radius"	"0"
-		"static_rate"	"0.75"
-		"static_rate_decay"	"0.4"
-		"static_radius"	"200.0"
-		"scare_radius"	"400.0"
-		"scare_cooldown"	"4.0"
-		
-		"anger_start"	"1.0"
-		"anger_page_time_diff"	"99999.0"
-		"anger_page_add"	"0.00"
-
-		"search_range"	"1024.0"
-		"search_sound_range"	"1024.0"
-		"search_alert_gracetime"	"1.0"
-		"search_alert_duration"	"5.0"
-		"search_chase_duration"	"10.0"
-		"search_chase_persistency_time_init"	"5.0"
-		"search_chase_persistency_time_add_newtarget"	"2.0"
-		"search_chase_persistency_time_add_visible_min"	"0.05"
-		"search_chase_persistency_time_add_visible_max"	"0.15"
-		"search_chase_persistency_time_add_attack"	"2.0"
-		
-		"wake_radius"	"150.0"
-		
-		"wander_move"	"1"
-
-		"jump_speed"	"600.0"
-		"airspeed"	"400.0"
-		
-		"idle_lifetime"	"8.0"
-		
-		"stun_enabled"	"1"
-		"stun_health"	"100"
-		"stun_duration"	"1.0"
-		"stun_cooldown" "3.5"
-		
-		"attacks"
+	"animations"
+	{
+		"idle"
 		{
 			"1"
 			{
-				"attack_delay"	"0.11"
-				"attack_range"	"290.0"
-				"attack_begin_range"	"100"
-				"attack_damage"	"20.0"
-				"attack_damagetype"	"1048576"
-				"attack_punchvel"	"5 5 5"
-				"attack_endafter" "0.24"
-				"attack_spread"	"60"
-			}	
-		}
-
-		"animations"
-		{
-			"idle"
-			{
-				"1"
-				{
-					"animation_idle"	"idle"
-					"animation_idle_playbackrate"	"1.0"
-				}
-			}
-
-			"walk"
-			{
-				"1"
-				{
-					"animation_walk"	"walk"
-					"animation_walk_playbackrate"	"1.0"
-				}
-			}
-
-			"run"
-			{
-				"1"
-				{
-					"animation_run"		"run"
-					"animation_run_playbackrate"	"1.0"
-				}
-			}
-
-			"stun"
-			{
-				"1"
-				{
-					"animation_stun"	"stun"
-					"animation_stun_playbackrate"	"1.0"
-				}
-			}
-
-			"attack"
-			{
-				"1"
-				{
-					"animation_attack"	"attack"
-					"animation_attack_playbackrate"	"1.0"
-				}
+				"name" "idle"
+				"playbackrate" "1.0"
 			}
 		}
-		
-		"sound_idle_cooldown_min"	"1.5"
-		"sound_idle_cooldown_max"	"3.5"
-		"sound_idle_volume"	"1.0"
-		
-		"sound_alertofenemy_cooldown_min"	"1.5"
-		"sound_alertofenemy_cooldown_max"	"3.5"
-		"sound_alertofenemy_volume"	"1.0"
 
-		"sound_chasingenemy_cooldown_min"	"1.0"
-		"sound_chasingenemy_cooldown_max"	"1.0"
-		"sound_chasingenemy_volume"	"1.0"
-		
-		"mod_precache"
+		"walk"
 		{
-			"1" "models/bossmodel.mdl"
-		}
-		
-		"mod_download"
-		{
-			"1" "models/bossmodel"
-		}
-		
-		"mat_download"
-		{
-			"1"	"materials/models/bossmodel/bosstexture"
-		}
-		
-		"download"
-		{
-			"1"	"materials/models/bossmodel/bosstexture_n.vtf"
-			"2"	"materials/models/bossmodel/bosstexture_2.vmt"
-		}
-		
-		"sound_alert_music"
-		{
-			"1"	"slender/bosssounds/bosssearch.wav"
-		}
-		
-		"sound_chase_music"
-		{
-			"1"	"slender/bosssounds/bosschase.wav"
-		}
-		
-                "sound_chase_visible"
-                {
-                        "1" "slender/bosssounds/bossvisible.wav"
-                }
-
-		"sound_static"
-		{
-			"1"	"slender/bosssounds/bossstatic.wav"
-		}
-		
-		"sound_scare_player"
-		{
-			"1" "slender/bosssounds/bossscare.wav"
-		}
-		
-		"sound_spawn_all"
-		{
-			"1"	"slender/bosssounds/bossintro.wav"
-		}
-		
-		"sound_idle"
-		{
-			"1" "slender/bosssounds/bossidle.wav"
-		}
-		
-		"sound_alertofenemy"
-		{
-			"1" "slender/bosssounds/bossalert.wav"
-		}
-		
-		"sound_chaseenemyinitial"
-		{
-			"1" "slender/bosssounds/bosschaseinit.wav"
-		}
-		
-		"sound_chasingenemy"
-		{
-			"1" "slender/bosssounds/bosschasing.wav"
-		}
-		
-		"sound_stun"
-		{
-			"1"	"slender/bosssounds/bossstun.wav"
-		}
-		
-		"sound_attackenemy"
-		{
-			"1"	"slender/bosssounds/bossattack.wav"
-		}
-		
-		"sound_attack_killed"
-		{
-			"1"	"slender/bosssounds/bosskill.wav"
-		}
-		"effects"
-		{
-			"light_name"
+			"1"
 			{
-				"type"	"dynamiclight"
-				"event"	"constant"
-				"origin"	"0 0 65"
-				"origin_custom"	""
-				"angles"	"0 0 0"
-				"angles_custom"	"0 0 0"
-				
-				"rendercolor"	"100 255 255 255"
-				"distance"	"120.0"
-				"brightness"	"6"
-				"cone"	"-1"
-				"spawnflags"	"1"
+				"name" "walk"
+				"playbackrate" "1.0"
+			}
+		}
+
+		"run"
+		{
+			"1"
+			{
+				"name" "run"
+				"playbackrate" "1.0"
+			}
+		}
+
+		"stun"
+		{
+			"1"
+			{
+				"name" "stun"
+				"playbackrate" "1.0"
+				"duration" "1.5"
+			}
+		}
+
+		"attack"
+		{
+			"1"
+			{
+				"name"	"attack"
+				"playbackrate"	"1.0"
 			}
 		}
 	}
+
+	"mod_precache"
+	{
+		"1" "models/bossmodel.mdl"
+	}
+
+	"mod_download"
+	{
+		"1" "models/bossmodel"
+	}
+
+	"mat_download"
+	{
+		"1" "materials/models/bossmodel/bosstexture"
+	}
+
+	"download"
+	{
+		"1" "materials/models/bossmodel/bosstexture_n.vtf"
+		"2" "materials/models/bossmodel/bosstexture_2.vmt"
+	}
+
+	"sound_alert_music"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bosssearch.wav"
+		}
+	}
+
+	"sound_chase_music"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bosschase.wav"
+		}
+	}
+
+	"sound_chase_visible"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bossvisible.wav"
+		}
+	}
+
+	"sound_static"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bossstatic.wav"
+		}
+	}
+
+	"sound_scare_player"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bossscare.wav"
+		}
+	}
+
+	"sound_spawn_all"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bossintro.wav"
+		}
+	}
+
+	"sound_idle"
+	{
+		"cooldown_min" "1.5"
+		"cooldown_max" "3.5"
+		"volume" "1.0"
+
+		"paths"
+		{
+			"1" "slender/bosssounds/bossidle.wav"
+		}
+	}
+
+	"sound_alertofenemy"
+	{
+		"cooldown_min" "1.5"
+		"cooldown_max" "3.5"
+		"volume" "1.0"
+
+		"paths"
+		{
+			"1" "slender/bosssounds/bossalert.wav"
+		}
+	}
+
+	"sound_chaseenemyinitial"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bosschaseinit.wav"
+		}
+	}
+
+	"sound_chasingenemy"
+	{
+		"cooldown_min" "1.0"
+		"cooldown_max" "1.0"
+		"volume" "1.0"
+
+		"paths"
+		{
+			"1" "slender/bosssounds/bosschasing.wav"
+		}
+	}
+
+	"sound_stun"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bossstun.wav"
+		}
+	}
+
+	"sound_attackenemy"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bossattack.wav"
+		}
+	}
+		
+	"sound_attack_killed"
+	{
+		"paths"
+		{
+			"1" "slender/bosssounds/bosskill.wav"
+		}
+	}
+	"effects"
+	{
+		"light_name"
+		{
+			"type" "dynamiclight"
+			"event"	"constant"
+			"origin" "0 0 65"
+			"angles" "0 0 0"
+
+			"rendercolor" "100 255 255 255"
+			"distance" "120.0"
+			"brightness" "6"
+			"cone" "-1"
+			"spawnflags" "1"
+		}
+	}
+}
 ```
 Some of the stuff not mentioned here can be found in the profiles_documentation.
 
@@ -584,7 +638,9 @@ Now all you need is one cue point, if the cue point doesn't start where you want
 
 Once you're happy with the theme, save it as a WAV file, but before you save it, go to Attributes... next to the Save button, scroll down until you see Microsoft ADPCM 44,100 kHz, 4 Bit, Stereo, 355 kbps and selected that. This will compress the WAV file down by around 60%. MP3s do not need this compression method. The difference between using WAVs for boss sounds and not themes is they follow the boss and not stay in one place unlike MP3s. At the end of the day, making boss sounds between MP3s or WAVs are completely up to you. Use this compression method for all WAV files.
 
+For MP3s or WAVs however, sound files must have a sampling frequency of either 44,100, 22,050, or 11,025. Anything not those three values will result in the sound not working in game.
+
 ## **Conclusion**
-More info should come in the future, but for now this is the basic stuff on how to make a working boss for your own server, take a look at [profiles_documentation](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/blob/master/addons/sourcemod/configs/sf2/profiles_documentation.cfg) in the config files if you want a deep explanation of every SF2 Modified function. Alternatively, check out the documentation by [Glubbable](https://github.com/Glubbable/Slender-Fortress-Documentation/blob/master/Boss%20Creation/profiles_documentation.cfg) if you want to make your boss exclusive to Glub's. Have fun.
+More info should come in the future, but for now this is the basic stuff on how to make a working boss for your own server, take a look at [profiles_documentation](https://github.com/Mentrillum/Slender-Fortress-Modified-Versions/blob/master/addons/sourcemod/configs/sf2/profiles_documentation.cfg) in the config files if you want a deep explanation of every SF2 Modified function. Alternatively, check out the documentation by [Glubbable](https://github.com/Glubbable/Slender-Fortress-Documentation/blob/master/Boss%20Creation/profiles_documentation.cfg) if you want to make your boss exclusive to Glub's (this is severely outdated though from what I've seen). Have fun.
 
 -Mentrillum
