@@ -30,6 +30,8 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 All downloads here are from the original GitHub page. Most of them may be outdated for Modified Versions.
 
+If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewriter](https://github.com/Mentrillum/Slender-Fortress-Config-Rewriter).
+
 ### Packs
 
 [Glubbable, Vincentor - Abandoned (B3A Version) + Chris Walker](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast.rar)
@@ -239,7 +241,7 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 ### Admin Content
 
-[Mentrillum - Galaxie The Fairy (Anti-Fun Squad)](https://mega.nz/file/RIJwlbJS#uu6nJkyek7IAlWasFoXEIfabNAGNH3SdNnCJ0-4Gbr8)
+[Mentrillum - Galaxie The Fairy (OC)](https://mega.nz/file/RIJwlbJS#uu6nJkyek7IAlWasFoXEIfabNAGNH3SdNnCJ0-4Gbr8)
 
 [Astolfo Alter - Mr. Shakedown (Yakuza)](https://www.dropbox.com/s/1gbh4idgwt9j5p4/Hiroya%20Egashira%20-%20Mr%20Shakedown.zip?dl=0)
 
@@ -261,17 +263,15 @@ All downloads here are from the original GitHub page. Most of them may be outdat
 
 [Mentrillum - Gangsta Doctor](https://www.dropbox.com/s/5xnx9e05qnkkd4k/Gangsta%20Doctor.zip?dl=0)
 
-[Mentrillum - The Monk](https://www.dropbox.com/s/fljzgae4ug9zfia/The%20Monk.zip?dl=0)
+[Mentrillum - The Monk (Kill the Monk)](https://www.dropbox.com/s/fljzgae4ug9zfia/The%20Monk.zip?dl=0)
 
-[Mentrillum - Seeman & Seeldier](https://www.dropbox.com/s/9f3fk7ocbn3jnue/Seeman%20%2B%20Seeldier.zip?dl=0)
-
-[Mentrillum - SCP-087-B Polish Parodies](https://www.dropbox.com/s/7wj5bydn8b4p0qh/SCP-087-B%20Polish%20Parody.zip?dl=0)
+[Mentrillum - Seeman & Seeldier (Freak Fortress 2)](https://www.dropbox.com/s/9f3fk7ocbn3jnue/Seeman%20%2B%20Seeldier.zip?dl=0)
 
 [Mentrillum - Rage Sniper (Freak Fortress 2)](https://www.dropbox.com/s/v2ciwvk1aiwjm0e/Rage%20Sniper.zip?dl=0)
 
 [Mentrillum - Armless (Found on the Tape, dr_aconian)](https://www.dropbox.com/s/hsrb1y925uhliu3/Armless.zip?dl=0)
 
-[Mentrillum - Painis Cupcake](https://www.dropbox.com/s/4332x0b58gywrcy/Painis%20Cupcake.zip?dl=0)
+[Mentrillum - Painis Cupcake (Freak Fortress 2)](https://www.dropbox.com/s/4332x0b58gywrcy/Painis%20Cupcake.zip?dl=0)
 
 [Mentrillum - Obese and Shadow Man (Special Strike)](https://mega.nz/file/4QIRgT4J#WAyQuMKpaZ1VSGVIhA5o36906XUYDy8V-yj4LB0KAgA)
 
