@@ -106,7 +106,6 @@ The following contents are console variables, which means they cannot be entered
 | sf2_warmupround_num | 1 | Sets the amount of Warmup Rounds that occur after the "Waiting for Players" phase. |
 | sf2_player_proxy_waittime | 35 | How long (in seconds) after a player was chosen to be a Proxy must the system wait before choosing him again. |
 | sf2_player_proxy_ask | 0 | Set to 1 if the player can choose before becoming a Proxy, set to 0 to force. |
-| sf2_halfzatoichi_healthgain | 20 | How much health should be gained from killing a player with the Half-Zatoichi? Set to -1 for default behavior. |
 | sf2_player_infinite_sprint_override | -1 | 1 = infinite sprint, 0 = never have infinite sprint, -1 = let the game choose. |
 | sf2_player_infinite_flashlight_override | -1 | 1 = infinite flashlight, 0 = never have infinite flashlight, -1 = let the game choose. |
 | sf2_player_infinite_blink_override | 0 | 1 = infinite blink, 0 = never have infinite blink, -1 = let the game choose. |
