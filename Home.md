@@ -237,7 +237,7 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Dookster, Smokey - Psychos + Goliath (Borderlands 2)](https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
 
-[Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/m9wsiuz27hi5p2u/AACoKq_gOoYtNCqJD7J6augBa?dl=0)
+[Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/rtrtel5j0whv781/AACPM4VHlKFlwT_9m8zAwFm0a?dl=0)
 
 ### Admin Content
 
