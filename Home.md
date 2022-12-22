@@ -358,4 +358,3 @@ And the officially supported servers of Modified Versions for keeping the gamemo
 * **Freaks n' Slender**
 * **Disc-FF**
 * **NxN Slender Fortress**
-* **District: Zen**
