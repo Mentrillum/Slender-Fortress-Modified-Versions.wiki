@@ -25,7 +25,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
 * [TF2 Items](https://builds.limetech.io/?p=tf2items) (Pick up the working gamedata file [here](https://github.com/asherkin/TF2Items/blob/master/tf2.items.txt))
-* [Steamtools](https://builds.limetech.io/?p=steamtools) (Pick up the working INC file [here](https://www.dropbox.com/s/5f1x3ya9nxqxqwn/Steamtools%20INC.zip?dl=0)) OR [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
+* [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
 * [Native Votes](https://github.com/sapphonie/sourcemod-nativevotes-updated)
 * [CollisionHooks](https://www.dropbox.com/s/60t4rqsd5893qwh/Collisionhooks.zip?dl=0)
