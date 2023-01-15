@@ -11,7 +11,7 @@ As of 1.5.0, the tutorial became outdated to follow through, so this is a revise
 
 * **Gravestone Markers**
 
-* **Store**
+* **Store** (Zephyrus Store works fine)
 
 # **Installing the plugin:**
 
