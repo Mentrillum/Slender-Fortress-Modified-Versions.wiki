@@ -108,7 +108,7 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [FrostyHoneyJuicy - Junction (B1, B2, B3 Version according to entity amount)](https://tf2maps.net/downloads/slender_junction.11192/)
 
-[meto - Gate 3 (B2 Version)](https://drive.google.com/file/d/1t2HKntvf8T4UnJW3LysytO-pNCjWaYcW/view?usp=sharing)
+[meto - Gate 3 (B2 Version)](https://drive.google.com/file/d/15uxGpWDGAUudQdvM36o6aJRaCO9rqsFR/view?usp=sharing)
 
 [Alox - Dawn of Time (V2 Version)](https://drive.google.com/file/d/1g9wrGg63_m9_N5x-bMwd_FQC_-I_S9np/view?usp=sharing)
 
