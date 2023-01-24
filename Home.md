@@ -357,4 +357,3 @@ And the officially supported servers of Modified Versions for keeping the gamemo
 * **Russian Slender Fortress**
 * **Freaks n' Slender**
 * **Disc-FF**
-* **NxN Slender Fortress**
