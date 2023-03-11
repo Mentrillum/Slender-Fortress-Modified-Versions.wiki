@@ -114,6 +114,8 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Alox - Industry (B4A Version)](https://drive.google.com/file/d/10UhB7ZHv5zJPXfDY7oLwlJBq3L_yVrQ7/view?usp=sharing)
 
+[Genuline - Skinwalker (V2 Version)](https://drive.google.com/file/d/1_1M1wx2CtxG61cONMJ1sz_5RTyt0a7u5/view?usp=share_link)
+
 ### Bosses
 
 [Mentrillum - KF2 Boss Pack](https://www.dropbox.com/s/fdzhhaj6zr8h5gl/Killing%20Floor%202%20Bosses.zip?dl=0)
@@ -158,6 +160,16 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [The Gaben - Torna (Xenoblade Chronicles 2)](https://drive.google.com/file/d/1Asokl-uxJcesYwweRKyKZvUyGRitAcnf/view?usp=sharing)
 
+[The Gaben - Senator Armstrong (Metal Gear Rising: Revengeance)](https://drive.google.com/file/d/1CBenPmhuNBUB7cHGuWIWNsv_wtkZw81_/view?usp=sharing)
+
+[The Gaben - Reaper Nurses (Dark Deception)](https://drive.google.com/file/d/14GpNhFGwuH5OmqS0jgHnGVzTjyh4kU1X/view?usp=sharing)
+
+[The Gaben - Toy Masters (Killing Floor)](https://drive.google.com/file/d/1735r6SW8JwI5Qpfh03hv7OrkjEcFVIGS/view?usp=share_link)
+
+[The Gaben - Frank Manera (Outlast: Whistleblower)](https://mega.nz/file/vdkCDKBA#vpAuyiYYiGMxTqGdfJG6T3VWsiY7BInqfE65t3is1Yk)
+
+[The Gaben - Mutant Boss (Paranoia 2)](https://drive.google.com/file/d/1Dfl-gCx-nwn7xxV7CoSLfXgwnuzcg8cJ/view?usp=sharing)
+
 [Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/4slkukfhg96mfob/Yakuza%200%20Dojima%20Lieutenants.zip?dl=0)
 
 [Astolfo Alter - Pyramid Head (Dead by Daylight)](https://www.dropbox.com/s/xg5pytykb6m9jg9/Dark%20Deception%20Executioner.zip?dl=0)
@@ -187,13 +199,15 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Astolfo Alter - Driller Killer (Power Drill Massacre)](https://www.dropbox.com/s/dpikt63jd11poum/Driller%20Killer%201.7.5.zip?dl=0)
 
+[Astolfo Alter - Dojima Lieutenants (Yakuza)](https://www.dropbox.com/s/6cjy0egzf6esdrn/SF2M%20-%20Dojima%20Lieutenants.zip?dl=0)
+
 [Omi-Box, Astolfo Alter - Paranoia](https://www.dropbox.com/s/u6jtsbxyhj7lzsk/Paranoia.zip?dl=0)
 
-[Lunar Republic Gaming, Nameless - Bill Cipher (Gravity Falls)](https://www.dropbox.com/s/sjg9ko7jj2ehljx/Bill%20Cipher.zip?dl=0)
+[Lunar Republic Gaming, Nameless - Bill Cipher (Gravity Falls)](https://drive.google.com/file/d/12T1FPlR9t_UJbkHR7hwtixKrOMxbpu_w/view)
 
-[Nameless - Bulldozer and Skulldozer (PAYDAY)](https://www.dropbox.com/s/c8c93n7364zgdue/Bulldozer%20and%20Skulldozer.zip?dl=0)
+[Nameless - Bulldozer and Skulldozer (PAYDAY)](https://drive.google.com/file/d/1iuVWbh9pZE3h4IG_JGnHFKgTQRenSLdL/view)
 
-[Nameless - Cartoon Cat (Trevor Henderson)](https://www.dropbox.com/s/ny5pnyqmlf8qvtn/Cartoon%20Cat.zip?dl=0)
+[Nameless - Cartoon Cat (Trevor Henderson)](https://drive.google.com/file/d/1eUHNCumFN7CGoDg98Qc8TewXVznzt7_b/view?usp=share_link)
 
 [Nameless - Flesher (SOMA)](https://www.dropbox.com/s/l90aiejuwaqyjld/Flesher.zip?dl=0)
 
@@ -201,15 +215,27 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Nameless - Handsome Jack (Borderlands)](https://www.dropbox.com/s/mf4h2futypduczy/Handsome%20Jack.zip?dl=0)
 
-[Nameless - Team Killer (Freak Fortress 2)](https://www.dropbox.com/s/zmbp1h2uck0uo36/Team%20Killer.zip?dl=0)
+[Nameless - Team Killer (Freak Fortress 2)](https://drive.google.com/file/d/1pTRbUaSgn38920yqqy9qPRMT-llwRBLN/view)
 
-[Nameless - Horseless Headless Horsemann](https://www.dropbox.com/s/fj57llvt3xol7g3/Horseless%20Headless%20Horsemann.zip?dl=0)
+[Nameless - Horseless Headless Horsemann](https://drive.google.com/file/d/1V5eDmZsrkTCMkecRWCtuNyNvFzpKcb8i/view?usp=share_link)
 
-[Nameless - Cloaker (Payday 2)](https://drive.google.com/file/d/1sFYffCIudmZK9mXfuatTVaL2HvVgksry/view?usp=sharing)
+[Nameless - Cloaker (Payday 2)](https://drive.google.com/file/d/1kGhNccfMsNpSrMOq4jHhj6djeD8ZzKBY/view)
 
-[Nameless - Lewis Pepper (Mystery Skulls)](https://drive.google.com/file/d/1wM6I0D7HAG4czuuhDb6BlTeXUb_ER_vc/view?usp=sharing)
+[Nameless - Lewis Pepper (Mystery Skulls)](https://drive.google.com/file/d/1krwX8ii4yNM6Lb_wq1-guE5f81ynlPXF/view)
 
-[Nameless - Neo Panzer Soldat (Call of Duty: Black Ops 3)](https://drive.google.com/file/d/1HDY_wcWss2Imy0NVwpcmIr8ylyb5G5ly/view?usp=sharing)
+[Nameless - Liberty Prime (Fallout 3)](https://drive.google.com/file/d/1SYeQ_U0cyHVv7jPW3KukG4nr9DwFsqqR/view?usp=share_link)
+
+[Nameless - Steve + Zombie Floaters + Zombie Baby (Grey Mod)](https://drive.google.com/file/d/1eBQ-8FaVbfz1IGsJT6-ss0PhPUrZSrpx/view?usp=share_link)
+
+[Nameless + KanP + Hoto Cocoa - Scarlet + Closer (Silent Hill 3)](https://drive.google.com/file/d/1X7iQXzVITgkxafzoc3gALyV0JWkSHefD/view?usp=share_link)
+
+[Nameless + The Gaben - Avogadro (Call of Duty: Black Ops 2)](https://drive.google.com/file/d/1xe7bbSh2mLaDhm2Vd-eisnQwO9Zx4ORf/view?usp=share_link)
+
+[Nameless + The Gaben - Neo Panzer Soldat (Call of Duty: Black Ops 3)](https://drive.google.com/file/d/1vJ86HcRnE0_NXIIRoIGaimgPlnPGKxql/view)
+
+[Nameless + The Gaben - Abomination Zolyn (TERA)](https://drive.google.com/file/d/1tDKGhI8c2dtveiUtQznqqfF67JLqNQdC/view?usp=share_link)
+
+[Nameless + Diviously - Lucy (Elfen Lied)](https://drive.google.com/file/d/1VG0XFqPQnFNV7LfI-BgiCH0RCpC4kYxb/view)
 
 [Diviously - Fiddlesticks (League of Legends)](https://drive.google.com/drive/folders/1QDfeNPdtphPncBN9dBGK2zpKY1nr43RI)
 
@@ -235,6 +261,8 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Juegos Pablo - Variants (Outlast)](https://www.dropbox.com/s/0nt7675xkzr050g/Outlast%20Patients%20Fix1.zip?dl=0)
 
+[Juegos Pablo - The Groom (Outlast: Whistleblower)](https://www.dropbox.com/s/huxpe11wmb5wff7/Eddie%20Gluskin.zip?dl=0)
+
 [Dookster, Smokey - Psychos + Goliath (Borderlands 2)](https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
 
 [Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/rtrtel5j0whv781/AACPM4VHlKFlwT_9m8zAwFm0a?dl=0)
@@ -243,7 +271,9 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Mentrillum - Galaxie The Fairy (OC)](https://mega.nz/file/RIJwlbJS#uu6nJkyek7IAlWasFoXEIfabNAGNH3SdNnCJ0-4Gbr8)
 
-[Astolfo Alter - Mr. Shakedown (Yakuza)](https://www.dropbox.com/s/1gbh4idgwt9j5p4/Hiroya%20Egashira%20-%20Mr%20Shakedown.zip?dl=0)
+[Astolfo Alter - Mr. Shakedown (Yakuza)](https://www.dropbox.com/s/sjoe5pddlbm5khv/SF2M%20-%20Mr%20Shakedown.zip?dl=0)
+
+[Astolfo Alter - Jo Amon (Yakuza)](https://www.dropbox.com/s/w9izs0mhje9jybq/SF2M%20-%20Jo%20Amon.zip?dl=0)
 
 [The Gaben - MLG Toliver Snipes (PTSD)](https://drive.google.com/file/d/1g74b3oeexOS74WRKxV5oFcig4_EcmOU7/view)
 
@@ -279,9 +309,11 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Astolfo Alter, Nameless - Bearded Expense](https://www.dropbox.com/s/fobd5bq58d3lklj/Bearded%20Expense.zip?dl=0)
 
-[Nameless - Bandits (S.T.A.L.K.E.R)](https://drive.google.com/file/d/11090aPhjsjZRx-gRyjXmyakYCzuAynGg/view?usp=sharing)
+[Nameless - Bandits (S.T.A.L.K.E.R)](https://drive.google.com/file/d/1vKE0ESdiP_l4WFWFq_QjR4p70jyGe2r6/view)
 
-[Nameless - Billy Herrington](https://drive.google.com/file/d/1n3KmBURj0QNv3zqiP5F-MhraldvtA64T/view?usp=sharing)
+[Nameless - Billy Herrington](https://drive.google.com/file/d/1L9SLdy87e4VK0hIoce1avnIRdNc3A_qN/view)
+
+[Nameless + The Gaben - Jack Frost + Robo Claus (KF1: Twisted Christmas)](https://drive.google.com/file/d/19pQznVxFjiAafxbKU7aft4nqNNMYpDmi/view?usp=share_link)
 
 [Diviously - Memphis Tennessee (Sonic 06 Fandub)](https://www.dropbox.com/s/lqskbc8hfu35yc8/Memphis%20Tennessee.zip?dl=0)
 
