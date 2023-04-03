@@ -373,7 +373,7 @@ And to all the people who volunteered to test this out from the beginning.
 
 **Kenzzer** - For the main base of SF2 1.5.0.
 
-**Spook** - For being that Bri'ish skeleton that helped District: Zen a lot.
+**Spook** - For being that Bri'ish skeleton that helped Slender Fortress Modified a lot.
 
 **Nameless** - For bringing back a Korean SF2 server for long time Korean SF2 players to enjoy.
 
