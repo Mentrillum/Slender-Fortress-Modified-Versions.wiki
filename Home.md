@@ -317,6 +317,8 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Diviously - Memphis Tennessee (Sonic 06 Fandub)](https://www.dropbox.com/s/lqskbc8hfu35yc8/Memphis%20Tennessee.zip?dl=0)
 
+[Dookster - Spanish Eeveequisition (Pokemon)](https://www.dropbox.com/scl/fo/2e0n7x6pgjkkkoiu5epau/h?dl=0&rlkey=klan67t0b2ttkooqqq964l4z5)
+
 More should come soon...
 
 # **Blacklisted Servers**
@@ -380,8 +382,6 @@ And to all the people who volunteered to test this out from the beginning.
 **Dookster** - For being an ideas man for Modified Versions that was actually good, some of which were put into the main gamemode.
 
 **Cally3D** - For the amazing Insanity model.
-
-**Diviously** - For editing wikis.
 
 And the officially supported servers of Modified Versions for keeping the gamemode alive.
 * **Team Demon Hamster**
