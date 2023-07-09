@@ -243,18 +243,6 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 [Diviously - Jhin (League of Legends)](https://www.dropbox.com/s/s2u0ukr86lt1yla/Jhin.zip?dl=0)
 
-[Dookster - HER (IMSCARED)](https://www.dropbox.com/sh/e2da7r5w68ajdpf/AAA49nnP1TOWzWlYIVKQsPCFa?dl=0)
-
-[Dookster - Agatha + Malak (Dark Deception)](https://www.dropbox.com/sh/h4l3sphahatv4nt/AAA_00kRnzqDdRfiCVmA7fGta?dl=0)
-
-[Dookster - The Addiction (Afraid of Monsters)](https://www.dropbox.com/sh/t2lp4m5lu93umyo/AADGG5ILVqSOzRi1N8u_LZrLa?dl=0)
-
-[Dookster - Book Simon (Cry of Fear)](https://www.dropbox.com/sh/cx7dlwskbxkbg1b/AAB7N8HxTV-BS2RUslsbQ9ENa?dl=0)
-
-[Dookster - The Trapper (Dead by Daylight)](https://www.dropbox.com/sh/6hwez0m2a5qunya/AADnxqtVYWujkWVrbK7fPvnsa?dl=0)
-
-[Dookster - Mewtwo (Pokemon)](https://www.dropbox.com/sh/8kky5fte7opfdbl/AADAnbjzh3CVHEynPdXrGkrwa?dl=0)
-
 [Page of Life - Monokuma (Danganronpa)](https://cdn.discordapp.com/attachments/747295740010954752/908809794226376766/Updated_Monokuma_SF2_Boss.zip)
 
 [Smokey - Constructed Infected (SOMA)](https://mega.nz/file/WX5SBTKS#oT_1Kuj9Yh3p0c3f9DeO0_zxyVAr5h7qHe2veN3tsRI)
@@ -264,8 +252,6 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 [Juegos Pablo - The Groom (Outlast: Whistleblower)](https://www.dropbox.com/s/huxpe11wmb5wff7/Eddie%20Gluskin.zip?dl=0)
 
 [Dookster, Smokey - Psychos + Goliath (Borderlands 2)](https://www.dropbox.com/sh/kgxpqzuo7gbsz9b/AADfzXsu9sJdULj8T9B_1Fqua?dl=0)
-
-[Dookster - Deathslinger (Dead by Daylight)](https://www.dropbox.com/sh/rtrtel5j0whv781/AACPM4VHlKFlwT_9m8zAwFm0a?dl=0)
 
 ### Admin Content
 
@@ -316,8 +302,6 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 [Nameless + The Gaben - Jack Frost + Robo Claus (KF1: Twisted Christmas)](https://drive.google.com/file/d/19pQznVxFjiAafxbKU7aft4nqNNMYpDmi/view?usp=share_link)
 
 [Diviously - Memphis Tennessee (Sonic 06 Fandub)](https://www.dropbox.com/s/lqskbc8hfu35yc8/Memphis%20Tennessee.zip?dl=0)
-
-[Dookster - Spanish Eeveequisition (Pokemon)](https://www.dropbox.com/scl/fo/2e0n7x6pgjkkkoiu5epau/h?dl=0&rlkey=klan67t0b2ttkooqqq964l4z5)
 
 More should come soon...
 
@@ -378,8 +362,6 @@ And to all the people who volunteered to test this out from the beginning.
 **Nameless** - For bringing back a Korean SF2 server for long time Korean SF2 players to enjoy.
 
 **Chillax** - For helping out with the map entities and other things.
-
-**Dookster** - For being an ideas man for Modified Versions that was actually good, some of which were put into the main gamemode.
 
 **Cally3D** - For the amazing Insanity model.
 
