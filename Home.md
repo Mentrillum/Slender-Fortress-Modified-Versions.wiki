@@ -359,8 +359,6 @@ And to all the people who volunteered to test this out from the beginning.
 
 **Spook** - For being that Bri'ish skeleton that helped Slender Fortress Modified a lot.
 
-**Nameless** - For bringing back a Korean SF2 server for long time Korean SF2 players to enjoy.
-
 **Chillax** - For helping out with the map entities and other things.
 
 **Cally3D** - For the amazing Insanity model.
@@ -371,4 +369,3 @@ And the officially supported servers of Modified Versions for keeping the gamemo
 * **Russian Slender Fortress**
 * **Freaks n' Slender**
 * **Disc-FF**
-* **NxN Slender Fortress**
