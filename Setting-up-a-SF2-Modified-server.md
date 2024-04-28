@@ -28,7 +28,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [SteamWorks](https://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
 * [Native Votes](https://github.com/sapphonie/sourcemod-nativevotes-updated)
-* [CollisionHooks](https://github.com/CookieCat45/CollisionHook/releases/tag/v1.2.0)
+* [CollisionHooks](https://github.com/voided/CollisionHook/releases/tag/v1.2.0)
 * [CBaseNPC](https://github.com/TF2-DMB/CBaseNPC/releases)
 
 **[Config Rewriter](https://github.com/Mentrillum/Slender-Fortress-Config-Rewriter)**
