@@ -305,10 +305,6 @@ If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewr
 
 More should come soon...
 
-# **Blacklisted Servers**
-
-**None, yay.**
-
 # **Special Thanks**
 ## **Legacy Versions**
 
