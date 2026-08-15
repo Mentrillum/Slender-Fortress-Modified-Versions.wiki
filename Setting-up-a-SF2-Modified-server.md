@@ -31,10 +31,6 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [CollisionHooks](https://github.com/voided/CollisionHook/releases/tag/v1.2.0)
 * [CBaseNPC](https://github.com/TF2-DMB/CBaseNPC/releases)
 
-**[Config Rewriter](https://github.com/Mentrillum/Slender-Fortress-Config-Rewriter)**
-
-As of version 1.7.5, all old config files are incompatible and require to be rewritten, this is where the config rewriter comes into play. Pick this up and as you get bosses, feed their config files in this config rewriter.
-
 **Plugin files**
 
 The files for SF2 Modified can be found [here](https://www.dropbox.com/s/cg1qyyvs4z3oxct/SF2%20Modified%20Content.zip?dl=0). Extract all the files in the server files here, server name or location/tf2/tf/. If the system prompts you if you want to replace the files, go right ahead.
