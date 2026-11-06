@@ -30,8 +30,6 @@ Keep in mind some of these bosses may not work due to missing sounds or they're 
 
 All downloads here are from the original GitHub page. Most of them may be outdated for Modified Versions.
 
-If you're gonna pick up bosses, rewrite all of the bosses using the [Config Rewriter](https://github.com/Mentrillum/Slender-Fortress-Config-Rewriter).
-
 ### Packs
 
 [Glubbable, Vincentor - Abandoned (B3A Version) + Chris Walker](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast.rar)
