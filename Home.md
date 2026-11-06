@@ -28,7 +28,7 @@ Regarding setting up the plugin, getting the basic idea of creating bosses, some
 ## **Legacy Versions**
 Keep in mind some of these bosses may not work due to missing sounds or they're just flat out too easy or hard to counter, in the future this all may be updated. Also, when downloading the map packs, make sure theres a navmesh file included with the map you're wanting to add, otherwise you cannot add it. An example for this would be Fright Yard.
 
-All downloads here are from the original GitHub page. Most of them may be outdated for Modified Versions.
+All downloads here are from the original GitHub page. Most of them may be outdated for Modified Versions but will still likely be usable.
 
 ### Packs
 
