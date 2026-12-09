@@ -29,7 +29,7 @@ Slender Fortress Modified requires plugins and extensions for it to run, most of
 * [More Colors](https://forums.alliedmods.net/showthread.php?t=185016)
 * [Native Votes](https://github.com/sapphonie/sourcemod-nativevotes-updated)
 * [CollisionHooks](https://github.com/voided/CollisionHook/releases/tag/v1.2.0)
-* [CBaseNPC](https://github.com/TF2-DMB/CBaseNPC/releases)
+* [CBaseNPC](https://github.com/voided/CBaseNPC/releases)
 
 **Plugin files**
 
